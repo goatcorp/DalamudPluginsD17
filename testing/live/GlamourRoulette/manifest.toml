@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/sleeds2/glamourroulette.git"
-commit = "2c076b8a01d16ec8e751106ba52b27f724305e50"
+commit = "a70c257add976f7041e1ce5408781822cc5956ea"
 owners = ["sleeds2"]
 maintainers = ["mchudoba"]
 changelog = """\
-**Update**: New Advanced Mode adds role-based tags to glamour plates, allowing more granular customization for what gets selected when a random glamour plate is rolled.
+**Update**: Added the ability to set custom Glam Plate names in settings.
 """
