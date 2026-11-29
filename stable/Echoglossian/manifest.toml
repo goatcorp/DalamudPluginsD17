@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/lokinmodar/Echoglossian.git"
-commit = "b60e40cbfd68ac5d2c7f9d7eb96b45f3126861d3"
+commit = "d8490cc6522df3ae7d40a5cfb1829a881311fce9"
 owners = ["lokinmodar"]
-changelog = "v4.2601.1031.2017 \n - move high-impact reference, quest, ToDo, action, item, and trait persistence off Dalamud callbacks\n - add the global translation toggle command and optional draggable HUD button\n - cache known Google no-translation outcomes to prevent repeated requests"
+changelog = "v4.2601.1128.2348 \n - move game-window and StringArrayData persistence off Dalamud callbacks\n - eliminate remaining DB-5 and DB-6 synchronous hotpaths, reducing audit findings from 224 to 189\n - stabilize Journal reward and HUD Gil tooltip geometry across reused short and long text"
