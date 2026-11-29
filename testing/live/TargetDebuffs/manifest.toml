@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Mistakingly/TargetDebuffs.git"
-commit = "1fd60c4839f31718141018a69936017c2a791767"
+commit = "25c1b676180e7ea72eee1f8b140eaf5390c12cd9"
 owners = [ "Mistakingly" ]
 changelog = '''
 - Initial release'''
