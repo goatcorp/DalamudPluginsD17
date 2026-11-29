@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/MidoriKami/DailyDuty.git"
-commit = "7a3e164ca33f26619f4451bf2cb392e078400064"
+commit = "a869eea1e598605b743eb23624a7e6cca3907031"
 owners = [ "MidoriKami",]
 project_path = "DailyDuty"
