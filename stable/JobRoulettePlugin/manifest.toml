@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/sleeds2/jobroulette.git"
-commit = "acb5ba12b575fa1c994948f461a2cfbbd84d5eab"
+commit = "a32312d22bff3f7ae090072abfa9d229d2112415"
 owners = ["sleeds2"]
 maintainers = ["mchudoba"]
 project_path = "JobRoulettePlugin"
 changelog = """\
-**Update**: Added class support.
+**Update**: Added a "/jr xp" command to roll below-level-cap jobs.
 """
