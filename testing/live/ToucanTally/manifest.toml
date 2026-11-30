@@ -1,6 +1,9 @@
 [plugin]
 repository = "https://github.com/astraeaffxiv/ToucanTally.git"
-commit = "c95ae45b3db15f5f9cc27c8112cfdc1a0fff5930"
+commit = "e34c4c3bdcc8f012e8ed01a365e2ee10e79fca44"
 owners = ["astraeaffxiv"]
 project_path = "ToucanTally"
-changelog = "Initial release."
+changelog = """
+- Special characters (Greek letters and so on) now show in every font, falling back to another font when the chosen one lacks them.
+- Dragged areas snap to other areas and to the screen, with guide lines across the screen. Hold Shift to place freely.
+"""
