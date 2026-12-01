@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "4e78a9d273532374df275f0248c1672803125f7c"
+commit = "a71806da6f757f654169bdfff3a6504d96ac4544"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Fixed: experience showed a small, wrong number (like "29 EXP") instead of the EXP you actually gained.
+- Fixed: positionals on enemies that can be hit from any side (no arrow on their target ring, like many Bozja mobs and bosses at the edge of their arena) showed "missed" even though the game gave you the bonus. They now always count as landed, just like with True North.
 """
