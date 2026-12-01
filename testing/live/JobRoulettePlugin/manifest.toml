@@ -1,9 +1,11 @@
 [plugin]
 repository = "https://github.com/sleeds2/jobroulette.git"
-commit = "a32312d22bff3f7ae090072abfa9d229d2112415"
+commit = "d4e892ac30564d966c8cfbb253d0e6a8c620ad25"
 owners = ["sleeds2"]
 maintainers = ["mchudoba"]
 project_path = "JobRoulettePlugin"
 changelog = """\
-**Update**: Added a "/jr xp" command to roll below-level-cap jobs.
+**Update**: Added a main plugin window for ease-of-use.
+- All Roulette actions have been added as buttons to this main UI.
+- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. 
 """
