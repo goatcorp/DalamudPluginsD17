@@ -1,5 +1,5 @@
 [plugin]
-repository = "https://github.com/tony-vn/SmartChatVisibility.git"
-commit = "fce21e1d1044098be4277c0e37eb26e1f241e6219beadd45f54ab2e3e7347e9c"
+repository = "https://github.com/tony-vn/SmartChatVisibility-SHA1.git"
+commit = "10f3478e0391552d5125e8c8f5ea7eaed6eead1e"
 owners = ["tony-vn"]
 project_path = "src/SmartChatVisibility"
