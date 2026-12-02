@@ -1,0 +1,15 @@
+[plugin]
+repository = "https://github.com/ItsSinister/Gilwright.git"
+commit = "6516947b9ca5ef312a8c82aefa3e5726e14b7761"
+owners = ["ItsSinister"]
+project_path = "plugin/GilwrightCoach"
+changelog = """
+Initial testing release of Gilwright Coach.
+
+- Next-up gil checklist from current DoH/DoL job + level
+- 30-minute session plan + timer
+- Custom Delivery gather finder (coords + job-switch reminder)
+- Weekly chores, craft profit helper, retainer timers, gear check, session notes
+- Unofficial fan QoL only — no gameplay automation
+- Not affiliated with Square Enix
+"""
