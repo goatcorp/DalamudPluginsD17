@@ -35,9 +35,11 @@ class Plugin(BaseModel):
     repository: str
     commit: str
     owners: list[str]
+    maintainers: Optional[list[str]]
     project_path: Optional[str]
     changelog: Optional[str]
     version: Optional[str]
+    minimum_version: Optional[str]
     # There's an opportunity here for additional validation since the value could technically be checked against a gpg 
     # key, but that will also require somehow informing the validator of the location of the gpg key
     secrets: Optional[dict[str, str]]
