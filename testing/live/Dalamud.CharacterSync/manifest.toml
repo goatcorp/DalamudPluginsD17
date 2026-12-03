@@ -1,10 +1,10 @@
 [plugin]
 repository = "https://github.com/Xpahtalo/Dalamud.CharacterSync.git"
-commit = "e756d2481c314f9ea27f21a97c94c104bdc7199f"
+commit = "8c8bb6c8433fe61f27e90aa498ffab424f8990f4"
 owners = [
 	"Xpahtalo"
 ]
 project_path = "Dalamud.CharacterSync"
 changelog = """
-Fixed file hook after last FFXIV broke it.
+Fixed file hook after last FFXIV update broke it.
 """
