@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/ItsSinister/Gilwright.git"
-commit = "ba74112b67c786b44d5d5a3a050994daa67c49eb"
+commit = "71324535f50b688c353663f88dff6228ad4b2d69"
 owners = ["ItsSinister"]
 project_path = "plugin/GilwrightCoach"
 changelog = """
