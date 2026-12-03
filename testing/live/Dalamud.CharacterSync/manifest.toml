@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Xpahtalo/Dalamud.CharacterSync.git"
-commit = "8c8bb6c8433fe61f27e90aa498ffab424f8990f4"
+commit = "fa23bdcaecb4a4ff7d07f9d02533bea6cb202de1"
 owners = [
 	"Xpahtalo"
 ]
