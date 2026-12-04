@@ -127,4 +127,5 @@ When submitting a plugin, please review the following:
 - [Terms of Service](https://github.com/goatcorp/FFXIVQuickLauncher/wiki/Terms-and-Conditions-of-Use-(XIVLauncher,-Dalamud-&-Official-Plugin-Repository)) - this includes the rights you grant us when uploading a plugin to this repository
 - [Code of Conduct](https://dalamud.dev/code-of-conduct) - governs all participation in this repository, including issues, PRs, and reviews
 - [AI Usage Policy](https://dalamud.dev/plugin-publishing/ai-policy) - governs the use of AI to assist with plugin creation and must be followed
+  - Please make sure to **indicate the level of AI usage in your manifest.toml**, as indicated in our policy, if you are using generative AI at a level that requires disclosure.
 - [Plugin Adoption Policy](https://dalamud.dev/faq/adoption) - explains what happens if you abandon your plugin, and includes instructions for taking over a plugin from another developer
