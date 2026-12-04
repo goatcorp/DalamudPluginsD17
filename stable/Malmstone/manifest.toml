@@ -1,8 +1,10 @@
 [plugin]
 repository = "https://github.com/pinapelz/ffxiv-malmstone.git"
-commit = "dbffb5c6f99683e459e9a36432a6221c5c4f71f1"
+commit = "aed8d800f15f0b2323dcf58a4aef379ec341e18b"
 owners = ["pinapelz"]
 project_path = "Malmstone"
 changelog = """
-- Update for 7.5 API 15
+- Re-work UI layout, more spacing/organization
+- Add playtime estimates for each mode
+- Improve wording of UI labels
 """
