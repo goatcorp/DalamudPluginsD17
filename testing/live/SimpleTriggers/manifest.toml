@@ -7,3 +7,8 @@ changelog = """
 ### SimpleTriggers v1.0.3
 * Replaced DECtalk with DECtalkMini.
 """
+
+# Parsed from PR disclosures (#8153, #8447). Highest declared level "assist" in #8447.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

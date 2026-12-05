@@ -18,3 +18,8 @@ changelog = """
 
 `Never been so easyer to spot Maidens`
 """
+
+# Parsed from PR disclosures (#8324). Highest declared level "assist" in #8324.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

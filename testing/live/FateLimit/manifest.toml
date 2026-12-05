@@ -11,3 +11,8 @@ changelog = """
 - New Diagnostics option to outline which windows and which part of your character the borders are kept out of.
 - Suggested by players on the FateLimit Discord.
 """
+
+# Parsed from PR disclosures (#9454, #9615, #9621). Highest declared level "copilot" in #9621.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

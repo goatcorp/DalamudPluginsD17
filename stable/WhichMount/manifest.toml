@@ -24,3 +24,8 @@ Version 1.5.5:
   - Expansion filter in the mount database
 
 """
+
+# Parsed from PR disclosures (#8641). Highest declared level "hint" in #8641. Level from megurte/WhichMount AI-DECLARATION.md referenced in #8641.
+[plugin.ai_disclosure]
+assets = false
+code = "hint"

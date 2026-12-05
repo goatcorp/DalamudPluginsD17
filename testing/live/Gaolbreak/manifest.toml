@@ -9,3 +9,8 @@ changelog = """\
 - Allow 3D overlay plugins to draw under the game's UI
 - Prevent ReShade or other graphics effects from affecting the UI
 """
+
+# Parsed from PR disclosures (#8912). Highest declared level "assist" in #8912.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

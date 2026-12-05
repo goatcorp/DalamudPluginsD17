@@ -2,3 +2,8 @@
 repository = "https://github.com/serifas/AbsoluteRP.git"
 commit = "47341d71b94f6c2ea0e8233a7e4e4474506810e4"
 owners = ["serifas"]
+
+# Parsed from PR disclosures (#8094). Highest declared level "assist" in #8094.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

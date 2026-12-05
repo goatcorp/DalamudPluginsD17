@@ -8,3 +8,8 @@ changelog = """
 - Fix handling of follow-up abilities versus upgraded actions.
 - Improve hotbar keybind detection for upgraded abilities.
 """
+
+# Parsed from PR disclosures (#9211). Highest declared level "assist" in #9211.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

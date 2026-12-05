@@ -6,3 +6,8 @@ owners = [
 ]
 project_path = "NamePlateDebuffs"
 changelog = "Support for M**dles, buffs and special statuses, and tweaks / bug fixes. I also did some minor config changes, so reset to defaults if it looks bad. That's the price of innovation."
+
+# Parsed from PR disclosures (#8207). Highest declared level "none" in #8207.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

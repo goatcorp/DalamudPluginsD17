@@ -7,3 +7,8 @@ changelog = """
 Version 1.0.1.0:
  - Icon by SnoodleWolfieB
 """
+
+# Parsed from PR disclosures (#8968). Highest declared level "copilot" in #8968. Level from meoiswa/Sundried AI-DECLARATION.md referenced in #8968.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

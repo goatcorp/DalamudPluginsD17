@@ -6,3 +6,8 @@ maintainers = ["mchudoba"]
 changelog = """\
 **Update**: Added the ability to set custom Glam Plate names in settings.
 """
+
+# Parsed from PR disclosures (#8955, #9024, #9038, #9619, #9623). Highest declared level "pair" in #9623.
+[plugin.ai_disclosure]
+assets = false
+code = "pair"

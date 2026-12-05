@@ -18,3 +18,8 @@ Stability:
 - Improved protection of existing user settings.
 - Verified configuration persistence across plugin reloads, updates, and game restarts.
 '''
+
+# Parsed from PR disclosures (#9287, #9450, #9492, #9497). Highest declared level "assist" in #9497.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

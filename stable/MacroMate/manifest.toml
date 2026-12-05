@@ -7,3 +7,8 @@ version = "1.0.27.4"
 changelog = """
 - Fix constantly writing HOTBAR.dat 
 """
+
+# Parsed from PR disclosures (#8533, #8593). Highest declared level "copilot" in #8593.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

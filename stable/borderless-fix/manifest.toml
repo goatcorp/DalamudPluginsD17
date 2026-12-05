@@ -6,3 +6,8 @@ owners = [
 ]
 project_path = "borderless-fix"
 changelog = "Update for API 15"
+
+# Parsed from PR disclosures (#8207). Highest declared level "none" in #8207.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

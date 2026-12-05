@@ -5,3 +5,8 @@ owners = [
 	"Bronya-Rand"
 ]
 project_path="KeybindsPlus"
+
+# Parsed from PR disclosures (#9374). Highest declared level "assist" in #9374.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

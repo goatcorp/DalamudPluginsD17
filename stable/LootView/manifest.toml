@@ -9,3 +9,8 @@ changelog = """
 - Currencies on their own: the currencies can now have a small window of their own, a currency HUD that stays on screen even with the loot window closed. Move it, resize it from its edges, lock it in place and choose how see-through its background is, from Settings > General. Show or hide it with the coin button or /lv currencies.
 - Put your currencies in your own order: drag one up or down, or right-click it to move it. Right-click also hides a currency; hidden ones come back from the same menu or from Settings, and Reset order goes back to the game's order. Works in the drawer as well.
 """
+
+# Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"

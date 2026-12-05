@@ -3,3 +3,8 @@ repository = "https://github.com/lokinmodar/Echoglossian.git"
 commit = "d8490cc6522df3ae7d40a5cfb1829a881311fce9"
 owners = ["lokinmodar"]
 changelog = "v4.2601.1128.2348 \n - move game-window and StringArrayData persistence off Dalamud callbacks\n - eliminate remaining DB-5 and DB-6 synchronous hotpaths, reducing audit findings from 224 to 189\n - stabilize Journal reward and HUD Gil tooltip geometry across reused short and long text"
+
+# Parsed from PR disclosures (#8510, #8674, #8675, #8789, #9006, #9009, #9026, #9027, #9031, #9125, #9151, #9163, #9177, #9183, #9207, #9213, #9271, #9547, #9625). Highest declared level "auto" in #9031.
+[plugin.ai_disclosure]
+assets = false
+code = "auto"
