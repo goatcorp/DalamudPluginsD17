@@ -9,3 +9,8 @@ Quest Text Recolor v1.4.1
 Changes:
 - Updated the plugin icon
 '''
+
+# Parsed from PR disclosures (#9287, #9450, #9492, #9497). Highest declared level "assist" in #9497.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

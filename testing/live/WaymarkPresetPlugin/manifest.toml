@@ -7,3 +7,8 @@ owners = [
     "Infiziert90",
 ]
 project_path = "WaymarkPresetPlugin"
+
+# Parsed from PR disclosures (#8207). Highest declared level "none" in #8207.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

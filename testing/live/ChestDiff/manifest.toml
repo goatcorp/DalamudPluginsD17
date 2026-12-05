@@ -4,3 +4,8 @@ commit = "ad734655381ef33b22c106dab54efa1923285c6f"
 owners = ["YuuNoce"]
 project_path = "ChestDiff"
 changelog = "Initial testing release."
+
+# Parsed from PR disclosures (#9293). Highest declared level "copilot" in #9293. AI-assisted assets disclosed in #9293.
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"

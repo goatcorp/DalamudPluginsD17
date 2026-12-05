@@ -4,3 +4,8 @@ commit = "ea1eab8864a1a221d213481d2fa0329388378520"
 owners = ["Nepharyas"]
 project_path = "ARealmReorganized"
 changelog = "Pieces stored inside outfits in the dresser are now taken into account: they show up as movable to the armoire, as duplicates and in sets, with the outfit they belong to named next to them."
+
+# Parsed from PR disclosures (#9143). Highest declared level "assist" in #9143.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

@@ -8,3 +8,8 @@ changelog = """
 - Update Dependencies
 - Added suppport for German and English UI.
 """
+
+# Parsed from PR disclosures (#8305). Highest declared level "assist" in #8305.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

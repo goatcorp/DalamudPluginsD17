@@ -21,3 +21,8 @@ This is a pretty big update. The directory now includes community events, Party 
 - Schedule handling has been reworked. The directory now tries to show each venue's next actual opening in your local timezone instead of just displaying the raw weekly schedule. Monthly schedules, breaks, one-off openings and active venue notices are supported, and openings more than a week away show the date as well.
 - Venue names and descriptions now show many more symbols and stylized letters; characters the game can't draw are replaced with plain letters instead of showing as boxes.
 - Added a clearer error message for cases where FFXIV Venues refuses requests from your network or region.'''
+
+# Parsed from PR disclosures (#8230, #9463). Highest declared level "copilot" in #9463.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

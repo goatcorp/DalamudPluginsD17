@@ -6,3 +6,8 @@ project_path = "TrainTracker"
 changelog = """Initial Testing Release
 Hunt train helper to make it easier to track where it's heading.
 See only the conductor's messages so you don't miss flags, instance messages, or other instructions. Optionally set map flags to come up automatically."""
+
+# Parsed from PR disclosures (#8711). Highest declared level "none" in #8711.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

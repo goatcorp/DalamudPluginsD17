@@ -9,3 +9,8 @@ changelog = """\
 - All Roulette actions have been added as buttons to this main UI.
 - Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. 
 """
+
+# Parsed from PR disclosures (#8667, #8760, #8776, #8833, #8858, #8901, #8902, #9004, #9025, #9100, #9128, #9146, #9150, #9184, #9626, #9631, #9637). Highest declared level "copilot" in #9637.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

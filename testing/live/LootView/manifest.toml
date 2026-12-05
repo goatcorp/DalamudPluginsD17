@@ -11,3 +11,8 @@ changelog = """
 - A Preview roll window button in Settings > Tracking shows the roll panel with sample items, to check how it looks without a duty. Nothing in the preview is sent to the game.
 - Routine messages such as item lookups and every single roll are now logged at Debug level. The Diagnostics report still includes them.
 """
+
+# Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"
