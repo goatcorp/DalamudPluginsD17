@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Bronya-Rand/ProxyPlayer.git"
-commit = "8c8827233257d2b1b884a67ea4e8d4e90e89e500"
+commit = "37ed8eddb027c915566ec8b560c974f4dab682a8"
 owners = [
 	"Bronya-Rand"
 ]
