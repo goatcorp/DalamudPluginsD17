@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/ZoliSoft/HotbarLockAnywhere.git"
+commit = "13a718923001c66ebadbc929540bbd2da9749eb3"
+owners = ["ZoliSoft"]
+project_path = "HotbarLockAnywhere"
+changelog = "Initial public testing release."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "Hotbar Lock Anywhere is a project I started to fix a limitation in FFXIV's HUD customization capabilities. My goal here was to create a lightweight plugin that feels like a native extension of the game instead of introducing another massive UI overhaul.\n\nI utilized a few systems (Codex and Claude) throughout development to assist with technical research, code implementation, troubleshooting, and optimization. While AI was responsible for writing some of the code, I actively made hand-crafted code customizations, directed the development process, set requirements, performed comprehensive testing, identified bugs and performance issues, and worked through many revisions to achieve the final state.\n\nCompatibility, performance, and maintaining the native FFXIV user experience were key goals for me throughout this process. I also personally designed and created the final plugin icon.\n\nI fully intend to continue maintaining the project, addressing compatibility issues as FFXIV and Dalamud receive updates, and supporting the community that utilizes it."
