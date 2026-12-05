@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "a71806da6f757f654169bdfff3a6504d96ac4544"
+commit = "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Fixed: positionals on enemies that can be hit from any side (no arrow on their target ring, like many Bozja mobs and bosses at the edge of their arena) showed "missed" even though the game gave you the bonus. They now always count as landed, just like with True North.
+- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.
 """
