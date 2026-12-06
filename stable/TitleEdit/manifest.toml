@@ -1,11 +1,20 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "2cf9063c80626223918b89c45e3201c1b1b35f54"
+commit = "59ce8a2a5ab0719bb68e875442927b893845364d"
 owners = [
     "RokasKil",
 ]
 project_path = "TitleEdit"
 changelog = """
- - Fixed most dynamic furniture objects like aquariums and partitions not showing up correctly
- - There are still some known edge cases with interactable objects like mannequins and chocobo stables
+Added emote support:
+- Supports /cpose
+- Supports regular emotes
+- Supports special looping emotes with ability to skip the intro animation
+- Supports weapon unsheating
+- Supports sitting
+Slightly improved UI in certain areas.
 """
+
+[plugin.ai_disclosure]
+assets = false
+code = "none"
