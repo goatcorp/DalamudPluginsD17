@@ -11,7 +11,7 @@ Added emote support:
 - Supports /cpose
 - Supports special looping emotes with option to skip the intro animation
 - Supports weapon unsheathing
-- Supports sitting in chair, sitting on ground and sleeping
+- Supports sitting in a chair, sitting on the ground and sleeping
 - Supports remembering logout state
 
 Slightly improved UI in certain areas.
