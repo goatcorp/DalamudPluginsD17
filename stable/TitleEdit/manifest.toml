@@ -7,11 +7,13 @@ owners = [
 project_path = "TitleEdit"
 changelog = """
 Added emote support:
-- Supports /cpose
 - Supports regular emotes
-- Supports special looping emotes with ability to skip the intro animation
-- Supports weapon unsheating
-- Supports sitting
+- Supports /cpose
+- Supports special looping emotes with option to skip the intro animation
+- Supports weapon unsheathing
+- Supports sitting in chair, sitting on ground and sleeping
+- Supports remembering logout state
+
 Slightly improved UI in certain areas.
 """
 
