@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/ZoliSoft/HotbarLockAnywhere.git"
-commit = "13a718923001c66ebadbc929540bbd2da9749eb3"
+commit = "b4161c99573a83b1253c2807d5f97dc0d75383fe"
 owners = ["ZoliSoft"]
 project_path = "HotbarLockAnywhere"
 changelog = "Initial public testing release."
