@@ -1,12 +1,31 @@
 [plugin]
 repository = "https://github.com/electr0sheep/ItemVendorLocation.git"
-commit = "f87fc997840f8b083e2554756294a2a1e2545fa8"
+commit = "d6ccbd4eaf2158a841fd628ee0d4810d2390ae54"
 owners = [
     "electr0sheep",
     "Nukoooo",
 ]
 project_path = "ItemVendorLocation"
 changelog = """
-- Patch 7.4 update (Dalamud 14)
+- Add new UI, taking inspiration from community plugins which I think look nice
+- Add teleport feature
+- Add support for displaying unlock requirements
+- Add linkable cost items
+- Add FC chest support
+- Add item search window
+- Fix some NPC IDs (Faarcrow)
+- Fix supply mission window bug
+- Fix a few apartment merchants
+- Fix a few Eureka merchants
+- Fix chat window bug that would cause context menu to show up for non-items
+- Fix glam dresser tooltip
+- Fix Eulmore merchant bug not showing correct floor
+- Fix vendor menu highlighting
+- Many backend changes
 """
-version = "2.12.0.0"
+version = "3.0.0.0"
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "Since commit 9739501dea5b0ba55025e5f76706e0ccebd6e75b, I used Claude Code to clear out the issue backlog and implement a series of improvements I have been wanting to make, but never had the time for. Nothing before that commit used any AI. All code is reviewed and tested by me before commit."
