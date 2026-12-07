@@ -1,0 +1,5 @@
+[plugin]
+repository = "https://github.com/Haselnussbomber/XivReflex.git"
+commit = "227fbb286117b86cb34bc28cf63707761f7c3a0b"
+owners = [ "Haselnussbomber" ]
+project_path = "XivReflex"

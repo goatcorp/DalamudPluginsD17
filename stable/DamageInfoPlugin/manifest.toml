@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/perchbirdd/DamageInfoPlugin.git"
-commit = "864498783b48a0d458c1cd5c30ee764797f4ec1c"
+commit = "a6c1bf63dc431ab299f656529490489599e2231d"
 owners = [
     "perchbirdd",
 ]

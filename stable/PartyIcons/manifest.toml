@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/nebel/xivPartyIcons.git"
-commit = "f595d107d5ddd1a47c9be613ee45646086e1f31b"
+commit = "15cfdb124865f316d63d0482146c01a5412beefa"
 owners = [
     "shdwp",
     "avafloww",

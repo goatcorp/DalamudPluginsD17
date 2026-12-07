@@ -1,8 +1,6 @@
 [plugin]
 repository = "https://codeberg.org/Linneris/dalamud-snooper.git"
-commit = "8d9981735972ad9efdbb62f682d2d0479ed7a4cb"
+commit = "406aa703ed69fe8627a97495229da6cc825ead44"
 owners = ["Maia-Everett"]
 project_path = "Snooper"
-changelog = """
-Update to Dalamud API 14.
-"""
+changelog = """It is now possible to remove the target player from a custom window. (Thanks Nerifyra!)"""

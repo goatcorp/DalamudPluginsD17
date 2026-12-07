@@ -1,11 +1,11 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "103ed0faf8935d04f2f91b12a7e34a9e716952d6"
+commit = "2cf9063c80626223918b89c45e3201c1b1b35f54"
 owners = [
     "RokasKil",
 ]
 project_path = "TitleEdit"
 changelog = """
-Maintenance:
-- Handle expanded festival count
+ - Fixed most dynamic furniture objects like aquariums and partitions not showing up correctly
+ - There are still some known edge cases with interactable objects like mannequins and chocobo stables
 """

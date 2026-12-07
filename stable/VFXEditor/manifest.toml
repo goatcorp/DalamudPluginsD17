@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/0ceal0t/Dalamud-VFXEditor.git"
-commit = "43befa3aa005e7d9a2ce4a8ed80f220409f863de"
+commit = "ed6b39dcca04225c15c404a35a46945119462015"
 owners = [
     "0ceal0t",
 ]

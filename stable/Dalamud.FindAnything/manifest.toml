@@ -1,8 +1,6 @@
 [plugin]
 repository = "https://github.com/goaaats/Dalamud.FindAnything.git"
-commit = "b675eac3c3ca164272abd751394ff32b2a276686"
-owners = [
-    "goaaats",
-    "nebel",
-]
+commit = "8bb9fa63a703ccc80be6f479d550606a73a617ee"
+owners = ["goaaats"]
+maintainers = ["nebel"]
 project_path = "Dalamud.FindAnything"

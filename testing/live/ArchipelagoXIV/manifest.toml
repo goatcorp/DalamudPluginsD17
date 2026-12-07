@@ -1,6 +1,7 @@
 [plugin]
 repository = "https://github.com/silasary/apxiv.git"
-commit = "936efa78fa1a448ccc1cc5fd14a134c49e8a0024"
+commit = "9e523ce5de5058ad6358285712ae7233b82e9c8b"
 owners = ["silasary"]
+maintainers = ["shonicth"]
 project_path = "ArchipelagoXIV"
-changelog = "7.4 support."
+changelog = "Added all custom delivery fish from 7.5. Fixed an error where collectable fish weren't handled. Waking sands check now works with non-english client languages, and fixed an issue where Waking Sands location was sending regardless of region logic."

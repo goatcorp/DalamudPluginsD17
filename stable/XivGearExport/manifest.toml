@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/VioletStardustXIV/XivGearExport.git"
-commit = "8a6d7bd7ed9a59af63196ba51e26838c5f159832"
+commit = "1a4a4ebf7f9d10911bf1b7975024fd4672ba5622"
 owners = ["VioletStardustXIV"]
 project_path = "XivGearExport"
 changelog = """
-- Compatibility with 7.4 and Dalamud 14.
+- Updated exported URLs to use the new, slash-based XivGear paths.
 """

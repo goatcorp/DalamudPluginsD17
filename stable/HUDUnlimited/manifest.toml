@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/MidoriKami/HUDUnlimited.git"
-commit = "04850e94c47b0b9eabb51d3af3cd2c391a9d6cb5"
-owners = ["MidoriKami"]
+commit = "824cce0f10d683cb5f96a371eb0fc3ece0f5b78c"
+owners = [ "MidoriKami",]
 project_path = "HUDUnlimited"

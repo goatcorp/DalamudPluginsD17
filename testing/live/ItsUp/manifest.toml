@@ -1,0 +1,15 @@
+[plugin]
+repository = "https://github.com/juan-medina/ItsUp.git"
+commit = "259c743b9fe8cd3fc3aa33d913b080e2a1d6baf0"
+owners = ["juan-medina"]
+project_path = "ItsUp"
+changelog = """
+- Display upgraded action names and icons based on character level.
+- Fix handling of follow-up abilities versus upgraded actions.
+- Improve hotbar keybind detection for upgraded abilities.
+"""
+
+# Parsed from PR disclosures (#9211). Highest declared level "assist" in #9211.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

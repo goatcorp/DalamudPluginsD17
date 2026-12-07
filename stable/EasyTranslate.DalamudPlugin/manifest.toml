@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Olaren15/ffxiv-easy-translate.git"
-commit = "07d2c5ea665741c2d78eb236ad548d8ee5d71224"
+commit = "4b6f606365d3997f1ae41dc795f62c0bb60c7169"
 owners = ["Olaren15"]
 project_path = "EasyTranslate.DalamudPlugin"
 changelog = """
-- 7.4 / API 14 compatibility
+- Code cleanup
 """

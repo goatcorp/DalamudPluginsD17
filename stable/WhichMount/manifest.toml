@@ -1,16 +1,31 @@
 [plugin]
 repository = "https://github.com/megurte/WhichMount.git"
-commit = "84e9f050c7a801db0403dce2d3312f5a7143ce64"
+commit = "27d5dfa4a989c3d2591f717757b800c6666e1c5f"
 owners = [
     "megurte"
 ]
 project_path = "WhichMount"
-version = "1.4.1"
+version = "1.5.6"
 changelog = """
-Version 1.4.1:
-  - UI fixes
-Version 1.4.0:
-  - UI/UX improvements
-  - Market Board availability obtion
-  - 7.4 patch mount data update
+Version 1.5.6:
+  - New feature: approximate Online Store price in non-store currencies (Brazilian real, Ukrainian hryvnia and more). Option added in mount database window
+  - New feature: mount database filters - unlocked, obtainable, market board, Mog Station and acquisition category
+  - New feature: 'Search in sources' option to search by how a mount is obtained
+  - 7.55 and 7.56 patch mount data update, missing sources filled for older mounts
+  - Window and table widths follow the Dalamud UI scale
+  - Fixed unbalanced window drawing when the mount list is collapsed
+
+Version 1.5.5:
+  - New feature: click a mount icon to link it in chat - mounts with a whistle are linked as a native item link
+  - New feature: 'Open in WhichMount' context menu entry on whistle and totem links in chat, opens the database with that mount
+  - New feature: click a totem icon in the tracks tab to link the totem in chat
+  - Mount name in 'Find Mount' chat output is now a clickable link
+  - Improved totem tracking
+  - Expansion filter in the mount database
+
 """
+
+# Parsed from PR disclosures (#8641). Highest declared level "hint" in #8641. Level from megurte/WhichMount AI-DECLARATION.md referenced in #8641.
+[plugin.ai_disclosure]
+assets = false
+code = "hint"

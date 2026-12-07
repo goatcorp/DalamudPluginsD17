@@ -1,18 +1,8 @@
 [plugin]
 repository = "https://github.com/Sohtoren/Altoholic.git"
-commit = "2d46b2b0ed3b507fa5a993f4631d6be7eb56c087"
+commit = "d8e1fd0256178d21a4dbd1e2a16206d44216bad3"
 owners = ["Sohtoren"]
 project_path = "Altoholic"
 changelog = """\
-- **General**:
-  Add:
-  * Timers tab and Timers standalone window
-  * Update some localization strings
-- **Timers**:
-  Add:
-  * Custom Deliveries allowances
-  * Doman Enclave donations
-  * Masked Carnivale
-  * Allied Society Daily Quest Allowance
-- **"Timers standalone windows**: Using /altoholic timer(s) open an icon that allow for a quickview of the timers. The icon size and transparency can be set in the config tab
+- **Progress**: Add forgotten 7.56 MSQ quest 
 """

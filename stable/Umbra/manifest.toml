@@ -1,28 +1,36 @@
 [plugin]
 repository = "https://github.com/una-xiv/umbra.git"
-commit = "52043e45a6fff74945930be83ee2a85c37f6be69"
-owners = [
-    "haroldiedema",
-    "alexpado",
-    "Bloodsoul"
-]
+commit = "43a2b44fb6249a4a1a0d4994a1e109dd5a1912f7"
+owners = [ "haroldiedema" ]
+maintainers = [ "alexpado", "Bloodsoul" ]
 project_path = "Umbra"
 changelog = """
-# Umbra 3.1.10
+# Umbra 3.1.18
 
 ## Fixes & Improvements
 
-- Tidied up some code & updated drawing library (By [Haselnussbomber](https://github.com/Haselnussbomber)).
-- Updated Umbra for compatibility with Dalamud API 14 (By [wolfcomp](https://github.com/wolfcomp)).
-- Dynamic Menu: Hide 'Move to Top' and 'Move to Bottom' context menu entries for 'Add Item' entry (By [alexpado](https://github.com/alexpado)).
-- Some small fixes for 7.4.
-
-## Known Problems
-
-- Msq Widget: The progress bar currently only counts overall progression. This is due to invalid data being retrieved.
+- Adds setting "Use windows draw list" to Toolbar Settings. By enabling it, other plugins may draw on top of Umbra Toolbars. This adds support for plugins that manage window layers. e.g. Gaolbreak (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Adds setting to auto-hide Auxiliary Toolbars (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Adds placeholders for Free Company name and tag (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Enables Occult Survey Point Markers for North Horn (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Added support for Fortune Carrot markers in North Horn (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Added support for Pot Coffer markers in North Horn (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Overhauled the Phantom Jobs widget with new display options. Users who prefer the old layout can easily swap back to it in the Widget Settings (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixes Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixes possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV)).
+- Fixes 24h clock displaying another format depending on operating system settings (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixes 12h clock displaying leading zero (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Gearset Switcher does now also hide the prefix in the header when configured (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Weather Widget now displays time left for the current weather (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fix Teleport Widget keeping old housing entries e.g. when world visiting (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
 Join [Umbra's Discord server](https://discord.gg/xaEnsuAhmm) for the latest updates and information.
 Visit the [website](https://una-xiv.github.io/umbra-docs/) for more information and guides on how to make the most out of Umbra.
 """
+
+# Parsed from PR disclosures (#9111). Highest declared level "assist" in #9111.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

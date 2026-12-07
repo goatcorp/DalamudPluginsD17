@@ -1,0 +1,5 @@
+[plugin]
+repository = "https://github.com/Zeffuro/LiteShade.git"
+commit = "eed904e0a6d84cc67c5eb2e8054d413554b6c5b5"
+owners = ["Zeffuro"]
+project_path = "LiteShade"

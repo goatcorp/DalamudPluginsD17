@@ -1,9 +1,13 @@
 [plugin]
 repository = "https://github.com/NeNeppie/AvantGarde.git"
-commit = "be3c6bdffc9c3c1cd4860eadc61eb41c9125788d"
+commit = "81745cbbc48e1aee65315111393d78639abe7d25"
 owners = ["NeNeppie"]
 project_path = "AvantGarde"
 changelog = """
-Update for Patch 7.4 / API 14
+- Added information on acquisition methods for some items.
+  - Sources currently available: Crafting, NPC Gil Shops, Marketboard, Duty Chests, Online Store.
+  - More sources coming SoonTM.
+- Moved to IAsyncDalamudPlugin.
+- Added a Ko-fi button.
 """
 

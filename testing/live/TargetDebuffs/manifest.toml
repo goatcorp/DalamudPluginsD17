@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/Mistakingly/TargetDebuffs.git"
+commit = "25c1b676180e7ea72eee1f8b140eaf5390c12cd9"
+owners = [ "Mistakingly" ]
+changelog = '''
+- Shows the statuses you apply to your current target (DoTs and debuffs) in a separate overlay, instead of only in the game's target bar.'''
+
+# Parsed from PR disclosures (#9471). Highest declared level "assist" in #9471. AI-assisted assets disclosed in #9471.
+[plugin.ai_disclosure]
+assets = true
+code = "assist"

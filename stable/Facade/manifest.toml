@@ -1,0 +1,4 @@
+[plugin]
+repository = "https://github.com/keifufu/Facade.git"
+commit = "07291dd607d29cdebfcfba3ee84bccc48fe9fed2"
+owners = ["keifufu"]

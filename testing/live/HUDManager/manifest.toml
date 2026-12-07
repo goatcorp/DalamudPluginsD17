@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/zacharied/FFXIV-Plugin-HudManager.git"
-commit = "77702438a8c2da4cd640dd032264e01082f7a130"
+commit = "51aee2f6e3cf07927edb6b14eb170ddec2f1d5ae"
 owners = ["zacharied", "nebel"]
 project_path = "HUDManager"

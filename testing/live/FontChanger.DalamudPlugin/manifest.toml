@@ -1,0 +1,12 @@
+[plugin]
+repository = "https://github.com/Soreepeong/FFXIV-FontChanger.git"
+commit = "ce7f9e49d14ada7eba34d5253c6550a2767e7a59"
+owners = ["Soreepeong"]
+maintainers = []
+project_path = "FontChanger.DalamudPlugin"
+changelog = "Testing release"
+
+# PR #9498 states no level ("Prototyped using AI. Manual reviewing and refactoring 80%-ish done"). Set to "copilot" by goat 2026-12-04.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

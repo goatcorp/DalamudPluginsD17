@@ -1,12 +1,10 @@
 [plugin]
 repository = "https://github.com/Xpahtalo/Dalamud.CharacterSync.git"
-commit = "879652ffe7a058cf27d57d9793cf46b619a91463"
+commit = "dd6f66af2527e175210cb5fbfb8ae0e86704576d"
 owners = [
-	"goaaats",
-	"reiichi001",
 	"Xpahtalo"
 ]
 project_path = "Dalamud.CharacterSync"
 changelog = """
-7.4/API14 support.
+Fixed file hook after last FFXIV update broke it.
 """

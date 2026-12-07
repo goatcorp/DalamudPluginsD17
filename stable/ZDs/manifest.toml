@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/Zeffuro/ZDs.git"
-commit = "e0f3f92a9d00d38bbf93cfa77552eaffab166d9b"
+commit = "b43131e2380e1ff78e85309504510729d65f5bd8"
 owners = ["Zeffuro"]
 project_path = "ZDs"

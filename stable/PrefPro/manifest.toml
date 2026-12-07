@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/perchbirdd/PrefPro.git"
-commit = "3ad8f39f128e49164d0b5c017ab113b063953631"
+commit = "202f2537f667b70ff6be82b46067c66d5f92b9e3"
 owners = [
     "perchbirdd",
 ]

@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Felscream/DragoonMayCry.git"
-commit = "44132bd22284d5aac89f98d1c643ee8e48ce58ac"
+commit = "12daccfb040bd91425f30f2981286951d9a5b55b"
 owners = ["Felscream"]
 project_path = "DragoonMayCry"
 changelog = """
-- fixed performance issue when changing jobs
+- Reduced audio latency
 """

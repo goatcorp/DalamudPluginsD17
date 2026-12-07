@@ -1,0 +1,5 @@
+[plugin]
+repository = "https://github.com/yfthbr/musical-guide.git"
+commit = "730124ed207530bb8ff0482c12c3a8a4589c77b0"
+owners = ["yfthbr"]
+project_path = "MusicalGuide"

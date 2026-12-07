@@ -1,0 +1,7 @@
+[plugin]
+repository = "https://github.com/Bronya-Rand/WukLamark.git"
+commit = "1054e5cd70230e162153edba6b37e29ae37e47ee"
+owners = [
+	"Bronya-Rand"
+]
+project_path="WukLamark"

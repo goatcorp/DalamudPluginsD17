@@ -1,8 +1,8 @@
 [plugin]
-repository = "https://github.com/MorCherlf/FFXIVDutyPusher.git"
-commit = "08cb12f051fa16108bc277c096ccd224eec704a5"
+repository = "https://github.com/DutyPusher/FFXIVDutyPusher.git"
+commit = "0d20c9fbabdee4b9b8331ce732c8523334f53099"
 owners = ["MorCherlf"]
 project_path = "DutyPusher"
 changelog = """\
-Update to API 14
+Update Ntfy Authentication Support
 """

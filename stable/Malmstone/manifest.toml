@@ -1,8 +1,10 @@
 [plugin]
 repository = "https://github.com/pinapelz/ffxiv-malmstone.git"
-commit = "86ff5ef59bccd3d0407b81682d7a64e32bfe6fdc"
+commit = "aed8d800f15f0b2323dcf58a4aef379ec341e18b"
 owners = ["pinapelz"]
 project_path = "Malmstone"
 changelog = """
-- Update for 7.4 API 14
+- Re-work UI layout, more spacing/organization
+- Add playtime estimates for each mode
+- Improve wording of UI labels
 """

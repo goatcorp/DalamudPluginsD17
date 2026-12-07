@@ -1,8 +1,5 @@
 [plugin]
 repository = "https://github.com/harbingerftw/Mappy.git"
-commit = "f4501b996956c4077c0cb40e69cde1e383dee657"
+commit = "37bb2d1c1eb4a3af068b210825d228042c93e1ec"
 owners = ["harbingerftw"]
 project_path = "Mappy"
-changelog = """
-- Fix undiscovered map rendering
-"""

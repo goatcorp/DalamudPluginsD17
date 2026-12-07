@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/wrath16/PvpStats.git"
-commit = "9dee0e1fd100ef97617f01cb5a3730b4c3300bbb"
+commit = "fae03f5a95837edfd7e0b63d559e827f7497b973"
 owners = ["wrath16"]
+maintainers = ["rennalol"]
 project_path = "PvpStats"
 changelog = """
-* Patch 7.4 update
-* Converted times to UTC to handle DST transitions.
+* Updated time filter options.
 """

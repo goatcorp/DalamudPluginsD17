@@ -1,8 +1,12 @@
 [plugin]
 repository = "https://github.com/Kurochi51/PetScale.git"
-commit = "5457a0c94178389954c7c89fb1336331c23ddf1d"
+commit = "646dbb284be77e2f2763573e83a9f43414adc285"
 owners = ["Kurochi51"]
 project_path = "PetScale"
 changelog = """
-- API update
+- Beasts are scaled irrelevant of their alt skin
+Warning: 
+- There's a very real chance that I ommited something, or broke some of the existing scaling, so this is a true testing release.
+  
+  Data should be unaffected by this change, but I can't make any guarantees.
 """

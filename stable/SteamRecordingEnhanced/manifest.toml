@@ -1,0 +1,8 @@
+[plugin]
+repository = 'https://github.com/RokasKil/SteamRecordingEnhanced.git'
+commit = '051d26aec7959380ac64f5f228a124eb081f921e'
+owners = [ 'RokasKil' ]
+project_path = 'SteamRecordingEnhanced'
+changelog = """
+ - Added my cat's ko-fi link
+"""

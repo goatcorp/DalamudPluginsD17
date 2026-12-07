@@ -1,7 +1,7 @@
 from re import compile
 from typing import Optional, Literal
 
-from pydantic import BaseModel, Extra, validator, Field
+from pydantic import BaseModel, Extra, StrictBool, StrictStr, validator, Field
 
 
 NUMBERS_ONLY = compile(r'^\d+$')
@@ -9,6 +9,7 @@ VERSION = compile(r'^(\d+\.)+\d+$')
 
 Type = Literal['file']
 Image = Literal['base', 'extended']
+AiCodeUsage = Literal['none', 'hint', 'assist', 'pair', 'copilot', 'auto']
 
 
 class Needs(BaseModel):
@@ -31,16 +32,28 @@ class Build(BaseModel):
         extra = Extra.forbid
 
 
+class AiDisclosure(BaseModel):
+    assets: StrictBool
+    code: AiCodeUsage
+    context: Optional[StrictStr]
+
+    class Config:
+        extra = Extra.forbid
+
+
 class Plugin(BaseModel):
     repository: str
     commit: str
     owners: list[str]
+    maintainers: Optional[list[str]]
     project_path: Optional[str]
     changelog: Optional[str]
     version: Optional[str]
+    minimum_version: Optional[str]
     # There's an opportunity here for additional validation since the value could technically be checked against a gpg 
     # key, but that will also require somehow informing the validator of the location of the gpg key
     secrets: Optional[dict[str, str]]
+    ai_disclosure: Optional[AiDisclosure]
 
     @validator('owners')
     def validate_owners(cls, owners):
