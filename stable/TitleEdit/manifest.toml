@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "59ce8a2a5ab0719bb68e875442927b893845364d"
+commit = "16934c6eec5ae98decf98fcdc063ac95e30516bc"
 owners = [
     "RokasKil",
 ]
