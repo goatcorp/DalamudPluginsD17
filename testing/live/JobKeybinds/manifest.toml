@@ -1,0 +1,12 @@
+[plugin]
+repository = "https://github.com/Talrunya/JobKeybinds.git"
+commit = "2090db54f496de34edd0d85dfcc20a023c04f6d4"
+owners = ["Talrunya"]
+maintainers = ["Talrunya"]
+project_path = "JobKeybinds"
+changelog = "Initial testing release: manual per-job hotbar keybinds, native key hints, and independent HUD-layout and command-menu selection."
+
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"
+context = "Ich habe das Konzept einer freien Tastaturbelegung für alle Aktionsleisten selbst entwickelt. Den Ablauf, die Logik und die gewünschten Funktionen habe ich festgelegt. Mit Unterstützung der KI habe ich das Konzept umgesetzt und zusätzlich die Farbwahl sowie die Schriftgröße der Belegungshinweise eingeführt. Die KI hat mich beim Programmieren und bei der technischen Umsetzung des Codes unterstützt. JobKeybinds führt keine automatische Rotation aus. Die Tastenbelegungen werden vom Spieler frei festgelegt und können je nach Job und Kommandomenü unterschiedlich sein. So lassen sich doppelte Tastenzuweisungen zwischen verschiedenen Kommandomenüs unterschiedlicher Jobs vermeiden."
