@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/PinkKittyCatte/LapCatCounter.git"
-commit = "0efa38a3278fb7b2a1f0154df33ac3a68dde64d6"
+commit = "1e2e8f4322600ef987f50778d93dd930756c8179"
 owners = ["PinkKittyCatte"]
 project_path = "LapCatCounter"
-changelog = "v1.1.1.1. Added 10 more achievements"
+changelog = "v1.1.2.0 Added 10 more achievements. Added a link in main window for support discord.  Updated headers for the stat window to allow sorting by stat type."
