@@ -1,5 +1,4 @@
 [plugin]
 repository = "https://github.com/keifufu/Facade.git"
-commit = "6d381cb8f09787fcc08c11a87b33b1781f347433"
+commit = "07291dd607d29cdebfcfba3ee84bccc48fe9fed2"
 owners = ["keifufu"]
-project_path = "."

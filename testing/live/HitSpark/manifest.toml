@@ -1,0 +1,13 @@
+[plugin]
+repository = "https://github.com/GitHixy/HitSpark.git"
+commit = "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc"
+owners = ["GitHixy"]
+project_path = "."
+changelog = """
+- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.
+"""
+
+# Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/spide-r/PvPAnnouncer.git"
-commit = "313533cdae9f104634dfe59c1416bd27a0728fb4"
+commit = "26e88b731311bf52161d4f842aded980544dd360"
 owners = ["spide-r"]
 project_path = "PvPAnnouncer"
-changelog = "Big UI Changes, bugfixes, etc."
+changelog = "Fixes and tweaks."

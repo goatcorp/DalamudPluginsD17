@@ -1,7 +1,7 @@
 [plugin]
 repository = "https://github.com/Critical-Impact/InventoryTools.git"
-commit = "70a9f410d9a8ab97bef6bcf795415ea2d7c75097"
+commit = "ad1ff01fede1848dfcd05b76a9ae13b0760d1222"
 owners = [ "Critical-Impact",]
 project_path = "InventoryTools"
-version = "1.15.0.13"
-changelog = "### Added\n- Added a tooltip that lists which of your curated lists contain the hovered item\n- Added IPC  which counts an item across a character and its retainers in a single call, scoped by inventory category with the option to include/exclude shared storage(free companies/housing)\n- Added IPC  which returns the same count broken down per character, retainer, free company and house\n### Fixed\n- Certain items that can be collectable were not showing up in the retrieval list in craft lists\n- IPC  and  were throwing an exception when given a character with no loaded inventory, now return an empty array"
+version = "1.15.1.1"
+changelog = "### Added\n- Added a Locations column to the Mobs compendium, click a flag to link the spawn location in chat or right click it to teleport\n- Added a \"Hunt Mark?\" column to the Mobs compendium\n- When the Mobs compendium is grouped by zone, a Current Zone menu can open the tab for the zone you are in, or follow you as you change zones\n### Fixed\n- Map links printed to chat from the compendium were showing the wrong name"

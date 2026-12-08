@@ -14,3 +14,8 @@ changelog = """\
 - If you want to pin a window to a specific addon, follow https://github.com/sourpuh/ffxiv_gaolbreak#pins
 - More pin improvements coming soon
 """
+
+# Parsed from PR disclosures (#8912). Highest declared level "assist" in #8912.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

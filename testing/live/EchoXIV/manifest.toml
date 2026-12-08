@@ -19,3 +19,8 @@ v1.0.2.1:
 - Added direct settings access from the translated-chat window and an option to control /tl chat status messages.
 - Centralized engine, instance, priority, and failover management in the Engines tab.
 """
+
+# Parsed from PR disclosures (#7785). Highest declared level "copilot" in #7785.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

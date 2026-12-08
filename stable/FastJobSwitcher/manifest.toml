@@ -7,3 +7,8 @@ changelog = """
 Version 4.1.0.0:
  - Added a help/usage tooltip to the "Classes and Jobs" option
 """
+
+# Parsed from PR disclosures (#8219). Highest declared level "none" in #8219.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

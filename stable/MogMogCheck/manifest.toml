@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/Haselnussbomber/MogMogCheck.git"
-commit = "1f1b40871e9351c44c8feded671deef5c7f22d33"
+commit = "efb5b613448934f9f764d75383fc75629b274075"
 owners = [ "Haselnussbomber" ]
 project_path = "MogMogCheck"

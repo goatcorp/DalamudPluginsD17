@@ -4,3 +4,8 @@ commit = "5e3c6fb798a215e46f5ef64fac9ee84d050ff718"
 owners = ["Populo"]
 project_path = "RetainerSales"
 changelog = "new way of getting retainer window that doesnt depend on ventures or sketchy translations and string.Replace"
+
+# Parsed from PR disclosures (#8182). Highest declared level "assist" in #8182.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

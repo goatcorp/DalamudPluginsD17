@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Infiziert90/ChatTwo.git"
-commit = "a63403c13d418348c6b6a449df3d69ca09132611"
+commit = "ca9aa992da06846c081e44841fa3145d5d401566"
 owners = [
     "Infiziert90"
 ]

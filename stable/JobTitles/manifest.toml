@@ -1,8 +1,4 @@
 [plugin]
 repository = "https://github.com/keifufu/JobTitles.git"
-commit = "be1a0843bd27c279279f6d8d0d3997df544ddb5f"
+commit = "1e5213494b273b409e3682ee3428663aba2f5ef8"
 owners = ["keifufu"]
-project_path = "."
-changelog = """
-- Support for Beastmaster
-"""

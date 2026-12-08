@@ -4,3 +4,8 @@ commit = "62d38ff8df810d52b8ee441c376a149172914238"
 owners = ["MapleRecall"]
 project_path = ""
 changelog = "- Add an option to exclude the current target's nameplate, HP bar, and cursor from the effect.\n- Add an option to disable the effect during native UI fades, with an adjustable smooth recovery."
+
+# Parsed from PR disclosures (#8991). Highest declared level "copilot" in #8991.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

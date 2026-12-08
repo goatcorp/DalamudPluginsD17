@@ -12,3 +12,8 @@ changelog = """
 - Added color variance filtering
 - Added name copy button for quick search
 """
+
+# Parsed from PR disclosures (#9425). Highest declared level "assist" in #9425.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

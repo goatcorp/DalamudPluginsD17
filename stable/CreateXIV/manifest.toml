@@ -15,3 +15,8 @@ changelog = """
 - Default `Wait` value for new Aliases is now `0`
 - Updated `Readme` on plugin github page
 """
+
+# Parsed from PR disclosures (#8731). Highest declared level "copilot" in #8731. Level from seventity7/CreateXIV AI-DECLARATION.md referenced in #8731.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Infiziert90/EurekaTrackerAutoPopper.git"
-commit = "9e3e60b6a755e1ffbb17f5c74dc40fcda9696c72"
+commit = "cf2609f2c6f5a8933d5b10073d5dd26e1d1ddab9"
 owners = [
     "Infiziert90"
 ]

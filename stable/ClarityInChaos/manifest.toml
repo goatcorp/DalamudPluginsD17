@@ -8,3 +8,8 @@ Version 2.5.1.1:
  - New Icon by SnoodleWolfieB
  - Updated to API15
 """
+
+# Parsed from PR disclosures (#8219). Highest declared level "none" in #8219.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

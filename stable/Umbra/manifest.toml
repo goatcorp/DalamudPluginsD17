@@ -29,3 +29,8 @@ changelog = """
 Join [Umbra's Discord server](https://discord.gg/xaEnsuAhmm) for the latest updates and information.
 Visit the [website](https://una-xiv.github.io/umbra-docs/) for more information and guides on how to make the most out of Umbra.
 """
+
+# Parsed from PR disclosures (#9111). Highest declared level "assist" in #9111.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

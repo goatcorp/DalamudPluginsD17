@@ -1,15 +1,18 @@
 [plugin]
 repository = "https://github.com/GitHixy/LootView.git"
-commit = "b967dfb4a2bf34d6b7b634925403dc235579abaf"
+commit = "11032cb108f433406ac0f8ed704f77b530024e19"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-# Version 1.6.1
+# Version 1.6.3
 
-- New currency drawer beside the loot window with every currency you hold (gil, tomestones, scrips, seals, MGP, PvP marks, tribal currencies and more), each cap and the weekly tomestone limit. Gains flash as they come in. Open it with the coin button; choose left or right in Settings → General.
-- A large banner at the top of the screen when someone commends you. Several commendations are counted on one banner, and it waits for the loading screen to finish. Resize, preview or turn it off in Settings → Effects.
-- Loot window scale from 60% to 140% in Settings → Appearance; the window can now be made much smaller.
-- Need, Greed and Pass buttons now sit right under the item name, so incoming rolls no longer push them away.
-- Locking the window from Settings → Appearance now takes effect straight away.
-- With "Hide the game's Need/Greed window" on, closing LootView's roll window now brings the game's window back, so you can always still roll.
+- With Dalamud's UI scale above 100%, the roll panel no longer stacks its text on top of itself. The decided and winner tags, the Need/Greed/Pass buttons and the player rows each keep their own space, and long names are shortened instead of running under the tags.
+- Settings, statistics, the loot table, the loot window and the currency drawer now grow with Dalamud's UI scale too.
+- A Preview roll window button in Settings > Tracking shows the roll panel with sample items, to check how it looks without a duty. Nothing in the preview is sent to the game.
+- Routine messages such as item lookups and every single roll are now logged at Debug level. The Diagnostics report still includes them.
 """
+
+# Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"

@@ -1,11 +1,22 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "7bf92cfefbcd608ee1eba3b76d472e7c0fbb1d49"
+commit = "16934c6eec5ae98decf98fcdc063ac95e30516bc"
 owners = [
     "RokasKil",
 ]
 project_path = "TitleEdit"
 changelog = """
-- Fix the game hanging on load (hopefully)
-- Improved BGM sheet loading logic
+Added emote support:
+- Supports regular emotes
+- Supports /cpose
+- Supports special looping emotes with option to skip the intro animation
+- Supports weapon unsheathing
+- Supports sitting in a chair, sitting on the ground and sleeping
+- Supports remembering logout state
+
+Slightly improved UI in certain areas.
 """
+
+[plugin.ai_disclosure]
+assets = false
+code = "none"

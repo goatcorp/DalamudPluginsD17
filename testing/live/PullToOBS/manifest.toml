@@ -8,3 +8,8 @@ changelog = """
 - Add InstaPost quick-save workflow with configurable in-game hotkey for on-demand replay buffer saves
 - Write timestamped instapost JSON descriptors for the companion tool limitcut (https://github.com/Miu-B/limitcut), including replay buffer, territory, player, and combat metadata for Discord posting workflows
 """
+
+# Parsed from PR disclosures (#8013, #8152, #8698, #8813). Highest declared level "copilot" in #8813.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

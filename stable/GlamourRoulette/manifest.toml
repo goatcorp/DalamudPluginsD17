@@ -1,11 +1,13 @@
 [plugin]
 repository = "https://github.com/sleeds2/glamourroulette.git"
-commit = "cf2b7cb50dbfb30396bf1434bc39caed882bdd1e"
+commit = "a70c257add976f7041e1ce5408781822cc5956ea"
 owners = ["sleeds2"]
 maintainers = ["mchudoba"]
 changelog = """\
-**New Plugin**: Glamour Roulette is a plugin for Final Fantasy XIV that randomly selects one of your saved Glamour Plates and swaps to it.
-- Allows the user to select eligible gearsets to be randomized.
-- Don't know what to wear tonight? Glamour Roulette has you covered!
-
+**Update**: Added the ability to set custom Glam Plate names in settings.
 """
+
+# Parsed from PR disclosures (#8955, #9024, #9038, #9619, #9623). Highest declared level "pair" in #9623.
+[plugin.ai_disclosure]
+assets = false
+code = "pair"

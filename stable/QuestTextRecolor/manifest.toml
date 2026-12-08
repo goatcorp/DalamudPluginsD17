@@ -1,0 +1,25 @@
+[plugin]
+repository = "https://github.com/ScareCrowLegion/QuestTextRecolor.git"
+commit = "c724816bee3c84c81fd031eb0cad2fe7504a91f4"
+owners = ["ScareCrowLegion"]
+project_path = "."
+changelog = '''
+Quest Text Recolor v1.4.2
+
+Improvements:
+- Improved configuration validation and migration safety.
+- Improved Penumbra compatibility checks and error diagnostics.
+- Improved recovery when Penumbra becomes temporarily unavailable.
+- Expanded popup positioning limits to ±500 px.
+- Improved diagnostic logging for quest popup components.
+
+Stability:
+- Added configuration safety and migration tests.
+- Improved protection of existing user settings.
+- Verified configuration persistence across plugin reloads, updates, and game restarts.
+'''
+
+# Parsed from PR disclosures (#9287, #9450, #9492, #9497). Highest declared level "assist" in #9497.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

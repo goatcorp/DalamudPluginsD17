@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Bronya-Rand/Dalamud.RichPresence.git"
-commit = "9963d2f9aa9a0f1a5a67f0c39b6694116f006302"
+commit = "71cb919c1749769abde1d5cba5ae8f267698cf18"
 owners = [
     "Bronya-Rand"
 ]
