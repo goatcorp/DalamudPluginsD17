@@ -1,10 +1,12 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc"
+commit = "06c877131b347b394526888c7022783f2e81ba88"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.
+- Added: buffs and debuffs on you and on others now have separate styles. "Buffs gained (others)", "Debuffs gained (others)" and their "lost" versions cover the debuffs you put on enemies and the buffs on your party. They start out looking exactly like before (your presets included) until you change them.
+- Added: text alignment (Text tab, Alignment). Put the left or right edge of the text on its anchor instead of the centre, so a scrolling column lines its numbers up on one side.
+- Added: a preset for each kind of content (Presets, By content). Pick different presets for dungeons, trials, raids, deep dungeons, field operations, PvP, other duties and the overworld; HitSpark switches on its own as you enter and leave them.
 """
 
 # Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.
