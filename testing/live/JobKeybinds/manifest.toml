@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Talrunya/JobKeybinds.git"
-commit = "2090db54f496de34edd0d85dfcc20a023c04f6d4"
+commit = "1d40e2007abfedd608bdae7df418ff452cc5a59a"
 owners = ["Talrunya"]
 maintainers = ["Talrunya"]
 project_path = "JobKeybinds"
@@ -9,4 +9,4 @@ changelog = "Initial testing release: manual per-job hotbar keybinds, native key
 [plugin.ai_disclosure]
 assets = true
 code = "copilot"
-context = "Ich habe das Konzept einer freien Tastaturbelegung auf allen Leisten entwickelt. Diese habe ich mit Hilfe der KI umgesetzt. zusätzlich haben wir die Farbwahl der Belegungstexte eingeführt sowie die Schriftgrösse. Ich hab den ganzen Ablauf und die Logik sowie die eigenen Wünsche erstellt und dargelegt. Die KI hat mich dabei im coden und der Umsetzung des Codes unterstützt und geholfen. Es gibt keinerlei automatische Rotation lediglich eine komplett frei Wahl der Tastenbelegung über alle Jobs und auch Kommandolisten somit werden Fehler von doppelt vergebenen Tastaturbelegungen in unterschiedlichen Kommando Menus vermieden."
+context = "I developed the concept for freely configurable key bindings across all hotbars. I defined the workflow, logic, and feature requirements, including the options to customize the color and font size of the key-hint text. I used AI assistance for the coding and technical implementation. JobKeybinds does not perform automatic rotations; it only provides freely configurable key assignments across jobs and command menus. The same key can be assigned differently depending on the selected job or command menu, helping prevent duplicate or conflicting key assignments across different command menus."
