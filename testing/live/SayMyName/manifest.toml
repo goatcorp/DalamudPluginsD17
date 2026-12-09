@@ -1,0 +1,22 @@
+[plugin]
+repository = "https://github.com/Cellar-Mander/say-my-name.git"
+commit = "c746f33b5d01e7020a273174b172993a77c6580e"
+owners = ["Cellar-Mander"]
+project_path = "SayMyName"
+changelog = '''
+Fixed:
+
+• The plugin's description in /xlplugins no longer says the Emote alert includes motion-only emotes. It never did: an emote whose chat message the emoter turned off can't alert.
+• Names, nicknames and custom words now match when Japanese text follows or comes before them with no space, as in "Aliceさん" or "Aliceが来た".
+• Chat lines that repeat the first letter of a name or nickname, such as "aaaaaa…", "a a a a…" or "a-a-a-a…", no longer take far longer to check than other lines of the same length.
+
+Changed:
+
+• Nicknames and custom words are now kept per character. Settings shows and edits only the logged-in character's lists, and only that character's lists alert and colour chat. If you used an earlier version from the Say My Name custom repository, the nicknames and custom words it saved are discarded, so each character starts with empty lists.
+• Dragging the Volume or Quiet time slider saves the settings once it settles, instead of on every frame of the drag.
+• Say My Name is now licensed under the GNU AGPL, version 3 or later, instead of the MIT License. Earlier releases stay under MIT.'''
+
+[plugin.ai_disclosure]
+assets = false
+code = "auto"
+context = "See https://github.com/Cellar-Mander/say-my-name/blob/v2.0.0.1/AI-DECLARATION.md"
