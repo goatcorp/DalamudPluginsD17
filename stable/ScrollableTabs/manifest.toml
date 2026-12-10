@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/Haselnussbomber/ScrollableTabs.git"
-commit = "aac44b943580f511f11790cfa64653e886f211d4"
+commit = "4d2c7f580983e785149ab8980afd9571ee4191a9"
 owners = [ "Haselnussbomber" ]
 project_path = "ScrollableTabs"
