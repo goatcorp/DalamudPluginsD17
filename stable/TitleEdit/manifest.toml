@@ -1,20 +1,12 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "16934c6eec5ae98decf98fcdc063ac95e30516bc"
+commit = "607a6d6c078cf3be6d5e418989b9b1e0377f7652"
 owners = [
     "RokasKil",
 ]
 project_path = "TitleEdit"
 changelog = """
-Added emote support:
-- Supports regular emotes
-- Supports /cpose
-- Supports special looping emotes with option to skip the intro animation
-- Supports weapon unsheathing
-- Supports sitting in a chair, sitting on the ground and sleeping
-- Supports remembering logout state
-
-Slightly improved UI in certain areas.
+- Added an option to make the selected character look at the camera with two modes: head or eyes only
 """
 
 [plugin.ai_disclosure]
