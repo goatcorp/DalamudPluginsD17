@@ -1,22 +1,27 @@
 [plugin]
 repository = "https://github.com/Elypha/BilingualTooltips.git"
-commit = "86bbd1568a1f1643803e7deeea27b820632bb055"
+commit = "cbe1f311174e5d2a564334b6b5c2e6f2603a1225"
 owners = ["Elypha"]
 project_path = "BilingualTooltips"
 changelog = """
-v1.7.1.0
+v1.9.0.0
 
-This is a major update and please check against your current settings after updating, as some settings have been renamed or removed.
+This update needs a new resource package. Please hit Update data when the plugin asks for it.
 
-- Add support for NPC dialogues.
-- Add support for a few more actions/items (DeepDungeon, minions/mounts, Bozjan, etc.).
-- Add lookup history window to show some statistics about your bilingual exploration.
-- Add support for all FFXIV official languages (JEDF plus Chinese and Korean, WIP).
+- Fix the item tooltip offset issue, typically seen as
+    - growing taller on cooldown
+    - blank space or overlapping lines when used with another typical implementation as in Price Insight and SimpleTweaks
+- Add support for Traditional Chinese and Korean, all 7 languages are now available.
+- Item/action/duty names and descriptions can now show languages your client doesn't have, via the resource package.
+- CJK text in game tooltips now displays properly even if your client's font doesn't have the characters.
+- Update NPC dialogue data to the current game version, now including the Gold Saucer (e.g., Mini Cactpot).
+- Fix NPC dialogues often matching the wrong line, especially in French.
+- Uncertain matches are marked with a yellow ? and lines missing from the package with a red !. Click it to copy a report. You can turn this off in settings.
+- Lines that only use your first or last name now show it correctly.
+- Name and gender in NPC dialogues now follow your current character by default.
+- The NPC dialogue window now keeps its size. Long lines fade out at the edge and can be scrolled.
+- Fix the NPC dialogue window not showing again when talking to the same NPC.
+- Fix plugin shortcuts also triggering game keybinds.
+- Plugin windows now also show during cutscenes.
 
-v1.7.2.0 ~ v1.7.6.0
-- Fix NPC dialogue matching issue for alphabetic languages (English, French, German, etc.).
-- Fix long tooltips going beyond the screen.
-- Gaps before/after the divider line between the translated description and the native one are now configurable in pixels.
-- Tooltip layout is computed more accurately for better alignment/less chance to break.
-- Fix the issue where the config window still pops up when the NPC dialogue feature is disabled.
 """
