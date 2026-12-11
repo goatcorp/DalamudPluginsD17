@@ -1,12 +1,12 @@
 [plugin]
 repository = "https://github.com/RokasKil/TitleEdit.git"
-commit = "9de4be9470580a5c23cfc0a0e4a232da67519c8d"
+commit = "d5d457b50c8f439ff63639de1f7bca7dd6f58480"
 owners = [
     "RokasKil",
 ]
 project_path = "TitleEdit"
 changelog = """
-- Added an option to make the selected character look at the camera with two modes: head or eyes only
+- Fix changes to the character override emote not triggering a configuration save
 """
 
 [plugin.ai_disclosure]
