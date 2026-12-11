@@ -1,12 +1,14 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "06c877131b347b394526888c7022783f2e81ba88"
+commit = "01913c68e965f53e3d6a814aa946cdd949a764a4"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Added: buffs and debuffs on you and on others now have separate styles. "Buffs gained (others)", "Debuffs gained (others)" and their "lost" versions cover the debuffs you put on enemies and the buffs on your party. They start out looking exactly like before (your presets included) until you change them.
-- Added: text alignment (Text tab, Alignment). Put the left or right edge of the text on its anchor instead of the centre, so a scrolling column lines its numbers up on one side.
-- Added: a preset for each kind of content (Presets, By content). Pick different presets for dungeons, trials, raids, deep dungeons, field operations, PvP, other duties and the overworld; HitSpark switches on its own as you enter and leave them.
+- Added: sounds (new Sounds page). Pick your own WAV or MP3 file for your crits, direct hits, crit heals, positionals you land or miss and critical damage taken, or any other category with "Show all categories". Each sound has its own volume, they can follow the game's volume, and a minimum gap keeps area attacks from spamming them. Only your own events play sounds.
+- Added: sound profiles. Group sounds in profiles and pick the one each preset plays with the speaker button in the preset list.
+- Added: a preset for each job (Presets, By job). HitSpark switches when you change job; a preset set for the content you're in still wins.
+- Added: positionals can colour the damage number instead of adding "Rear" / "Flank" text, or both (General, Positionals).
+- Added: Multi-hit "Merge" per action. The hits add up into one number in one place, changing colour with each hit, until the total replaces it. "Uniform colour" keeps every hit in its style's colour.
 """
 
 # Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.
