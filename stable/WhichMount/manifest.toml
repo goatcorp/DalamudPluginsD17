@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/megurte/WhichMount.git"
-commit = "e0ae01dd82a338eb822ecf324cf8208fc01d7bc7"
+commit = "d8c4ed402e8bcaf836d79459849d3c02769dda82"
 owners = [
     "megurte"
 ]
