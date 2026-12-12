@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/megurte/NiceTitle.git"
-commit = "60ff941bb2a5e14491970d3fcc1809698fcfafa3"
+commit = "dc9d26dc182444989c47d676a9d834a5e2759901"
 owners = [
     "megurte"
 ]
