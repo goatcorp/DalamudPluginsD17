@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/MidoriKami/VanillaPlus.git"
-commit = "f707b0346cef4564d176b44aef36d22baf3a924c"
+commit = "cbbd7640778660770aad58fb5a34441648a65f5d"
 owners = [ "MidoriKami", "Haselnussbomber",]
 project_path = "VanillaPlus"
