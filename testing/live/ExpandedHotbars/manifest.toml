@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/MidoriKami/ExpandedHotbars.git"
-commit = "0c6578ea5043257afda65dda15b3747693c77bda"
+commit = "894678737067dd40bec68eaf40da6acbd0a4221a"
 owners = [ "MidoriKami",]
 project_path = "ExpandedHotbars"
 
