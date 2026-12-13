@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/FFXIV-Sonar/SonarDistrib.git"
-commit = "e883116d6235101f7b77bf3dd75c76ec6e8f8d48"
+commit = "1675e3c1f2e14af043ed2e64492fd54c9143ea2b"
 owners = ["rreminy"]
 project_path = "SonarPlugin"
 changelog = "Check Sonar Discord for more information: https://discord.gg/K7y24Rr"
