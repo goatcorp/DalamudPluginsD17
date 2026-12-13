@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/lokinmodar/Echoglossian.git"
-commit = "d19b2e02c2fe2c012cf5dc5a20669aa6b325663c"
+commit = "e8e48c9565d6ea20bef6d2fb21fe6da0dbbc3e95"
 owners = ["lokinmodar"]
-changelog = "v4.2601.1207.2331\n - Follow the Windows display language and restore reviewed localization resources.\n - Add sheet-backed map, teleport, and MainCommand translations.\n - Restore original ScenarioTree and MainCommand hover text on disable or unload.\n - Show the dialogue glossary for LLM routing and finish async runtime database work."
+changelog = "v4.2601.1213.0019\n - Choose custom native fonts and fill missing characters with bundled Noto fonts.\n - Use one-click recommended setup and native translation for more languages.\n - Preserve game icons and dialogue wrapping, with font preparation in the background.\n - Follow the illustrated configuration guides and updated documentation."
 
 # Parsed from PR disclosures (#8510, #8674, #8675, #8789, #9006, #9009, #9026, #9027, #9031, #9125, #9151, #9163, #9177, #9183, #9207, #9213, #9271, #9547, #9625). Highest declared level "auto" in #9031.
 [plugin.ai_disclosure]
