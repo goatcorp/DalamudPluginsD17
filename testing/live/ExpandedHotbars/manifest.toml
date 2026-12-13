@@ -3,3 +3,8 @@ repository = "https://github.com/MidoriKami/ExpandedHotbars.git"
 commit = "0c6578ea5043257afda65dda15b3747693c77bda"
 owners = [ "MidoriKami",]
 project_path = "ExpandedHotbars"
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "AI was used to help enhance the functionality of this plugin by doing deep research and providing its findings for me to improve the plugin with."
