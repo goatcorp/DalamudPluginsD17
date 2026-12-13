@@ -1,13 +1,13 @@
 [plugin]
 repository = "https://github.com/GitHixy/LootView.git"
-commit = "52aa064f02ebbbeab3c66069d15e65fa49adc735"
+commit = "b66324d543ce2e42bc8d24484c0d950b92934976"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-# Version 1.6.6
+# Version 1.6.7
 
-- Currencies on their own: the currencies can now have a small window of their own, a currency HUD that stays on screen even with the loot window closed. Move it, resize it from its edges, lock it in place and choose how see-through its background is, from Settings > General. Show or hide it with the coin button or /lv currencies.
-- Put your currencies in your own order: drag one up or down, or right-click it to move it. Right-click also hides a currency; hidden ones come back from the same menu or from Settings, and Reset order goes back to the game's order. Works in the drawer as well.
+- Priority items in the roll window: choose which kinds of item come first (mounts, orchestrion rolls, minions, Triple Triad cards, barding, emotes and hairstyles, fashion accessories, framer's kits or gear) in Settings > Tracking > Priority items, and drag them into your order. Items you still have to choose on always stay above the results; the priority sorts within each group.
+- The roll window preview now includes a mount, so you can see your priority list at work without entering a duty.
 """
 
 # Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.

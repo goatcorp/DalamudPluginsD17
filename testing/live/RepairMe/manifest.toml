@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/chalkos/RepairMe.git"
+commit = "a54293385a4af1b6daf8f79a8cb1d4e223acc650"
+owners = [ "SamuraiKal", "chalkos" ]
+project_path = "RepairMe"
+changelog = "v2.1.0: new tabbed settings window; new alerts for repairable gear and empty equipment slots; server info bar (DTR) entries; alert/label scaling and per-alert sounds; spiritbond minimum item level filter; /repairme subcommands; percentages now round down; overlays hide during the idle camera and the bars draw in their own window; settings boxes and window follow Dalamud's font size; alert sounds no longer leak a window each; settings save once an edit finishes; position copy and undo fixed; job and off-hand detection follow the game data. Existing configurations are migrated."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "Most of the code was written by an AI coding agent (GitHub Copilot for 2.0.0, Devin CLI for 2.0.1 and 2.1.0) while I defined the features and design, reviewed each change, required unit tests, and tested every feature in game. The icon and screenshots are hand-made originals, not AI-generated."

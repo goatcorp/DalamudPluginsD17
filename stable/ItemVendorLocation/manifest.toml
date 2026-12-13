@@ -11,8 +11,6 @@ changelog = """
 - Fix various highlighting problems
 - Add option to exclude Irregular Tomestone vendors
 """
-version = "3.0.1.0"
-
 [plugin.ai_disclosure]
 assets = false
 code = "copilot"

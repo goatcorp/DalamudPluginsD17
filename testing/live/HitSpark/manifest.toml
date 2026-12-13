@@ -1,10 +1,14 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc"
+commit = "01913c68e965f53e3d6a814aa946cdd949a764a4"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.
+- Added: sounds (new Sounds page). Pick your own WAV or MP3 file for your crits, direct hits, crit heals, positionals you land or miss and critical damage taken, or any other category with "Show all categories". Each sound has its own volume, they can follow the game's volume, and a minimum gap keeps area attacks from spamming them. Only your own events play sounds.
+- Added: sound profiles. Group sounds in profiles and pick the one each preset plays with the speaker button in the preset list.
+- Added: a preset for each job (Presets, By job). HitSpark switches when you change job; a preset set for the content you're in still wins.
+- Added: positionals can colour the damage number instead of adding "Rear" / "Flank" text, or both (General, Positionals).
+- Added: Multi-hit "Merge" per action. The hits add up into one number in one place, changing colour with each hit, until the total replaces it. "Uniform colour" keeps every hit in its style's colour.
 """
 
 # Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.

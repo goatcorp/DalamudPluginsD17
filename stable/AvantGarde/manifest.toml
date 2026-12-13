@@ -1,13 +1,13 @@
 [plugin]
 repository = "https://github.com/NeNeppie/AvantGarde.git"
-commit = "81745cbbc48e1aee65315111393d78639abe7d25"
+commit = "b09c05331026ac0098e0fb9abb8d09c863f9d775"
 owners = ["NeNeppie"]
 project_path = "AvantGarde"
 changelog = """
-- Added information on acquisition methods for some items.
-  - Sources currently available: Crafting, NPC Gil Shops, Marketboard, Duty Chests, Online Store.
-  - More sources coming SoonTM.
-- Moved to IAsyncDalamudPlugin.
-- Added a Ko-fi button.
+- Added more types of acquisition methods:
+  - Retainer Ventures, 
+  - Loot coffers, Lockboxes, Deep Dungeon sacks,
+  - Achievements,
+  - Desynthesis.
 """
 
