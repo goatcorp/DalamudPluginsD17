@@ -3,3 +3,8 @@ repository = "https://github.com/MidoriKami/VanillaPlus.git"
 commit = "1bc1cbd5a360b4975aa192c72dfc154490109d39"
 owners = [ "MidoriKami", "Haselnussbomber",]
 project_path = "VanillaPlus"
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "AI is used at the assist level to help with debugging, troubleshooting, profiling, and implementing bulk refactors mor easily."
