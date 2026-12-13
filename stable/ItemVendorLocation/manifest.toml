@@ -1,30 +1,16 @@
 [plugin]
 repository = "https://github.com/electr0sheep/ItemVendorLocation.git"
-commit = "d6ccbd4eaf2158a841fd628ee0d4810d2390ae54"
+commit = "3b16124dc150654137c68c030227e11852922784"
 owners = [
     "electr0sheep",
     "Nukoooo",
 ]
 project_path = "ItemVendorLocation"
 changelog = """
-- Add new UI, taking inspiration from community plugins which I think look nice
-- Add teleport feature
-- Add support for displaying unlock requirements
-- Add linkable cost items
-- Add FC chest support
-- Add item search window
-- Fix some NPC IDs (Faarcrow)
-- Fix supply mission window bug
-- Fix a few apartment merchants
-- Fix a few Eureka merchants
-- Fix chat window bug that would cause context menu to show up for non-items
-- Fix glam dresser tooltip
-- Fix Eulmore merchant bug not showing correct floor
-- Fix vendor menu highlighting
-- Many backend changes
+- Add different shop highlighting option
+- Fix various highlighting problems
+- Add option to exclude Irregular Tomestone vendors
 """
-version = "3.0.0.0"
-
 [plugin.ai_disclosure]
 assets = false
 code = "copilot"
