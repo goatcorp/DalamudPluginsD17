@@ -3,3 +3,8 @@ repository = "https://github.com/MidoriKami/SortaKinda.git"
 commit = "62f1d76f2a012048e637a59538ae185646174c06"
 owners = [ "MidoriKami",]
 project_path = "SortaKinda"
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "AI is used on demand to help with debugging or bulk editing/refactoring of code and fancifying the ui a little but not in the kinda slop gross way."
