@@ -7,4 +7,4 @@ project_path = "VanillaPlus"
 [plugin.ai_disclosure]
 assets = false
 code = "assist"
-context = "AI is used at the assist level to help with debugging, troubleshooting, profiling, and implementing bulk refactors mor easily."
+context = "AI is used at the assist level to help with debugging, troubleshooting, profiling, and implementing bulk refactors more easily."
