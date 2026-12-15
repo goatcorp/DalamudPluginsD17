@@ -1,9 +1,14 @@
 [plugin]
 repository = "https://github.com/powellad/Toastingway.git"
-commit = "0b7f4788aa00e5db68e374233c784e87ddd48171"
+commit = "90e45bb73a98fe14078bb755209f3b51e8750078"
 owners = ["powellad"]
 project_path = "ToastingwayPlugin"
-version = "1.4.0.1"
+version = "2.0.0.0"
 changelog = """
-Fix for restoring saved configuration.
+Added custom card notifier.
 """
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "Scaffolding and generation of unit tests and implementation of ImGui card notifier."
