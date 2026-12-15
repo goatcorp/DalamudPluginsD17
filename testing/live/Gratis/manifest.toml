@@ -1,24 +1,25 @@
 [plugin]
 repository = "https://github.com/t3sco/Gratis.git"
-commit = "70aedde6225e5a30499e67369180b698f9ae333d"
+commit = "5ade49e869c6a40b6fba23b544378d6186ed4e19"
 owners = ["t3sco"]
 project_path = "Gratis"
 changelog = '''
-Gratis 0.1.4.0
+Gratis 0.1.4.1
 
 New
-- A Gratis aethernet window replaces the game's list: destinations grouped by area, a filter, number keys, and a map beside the list in your map's colours (Settings > Map > Places > Aethernet).
-- Guided aethernet trips mark the next stop on that map, and carry on as soon as you reach any map of the destination's network.
-- Copy flag link and Flag here and copy link in the right-click menu put a <flag> link on your clipboard to paste into chat.
-- Enemies and other players can have their own colours (Settings > Map > Markers > Marker colours and size).
-- Place names on the map can take a colour of your choice (Settings > Map > View > Map labels > Label colour).
+- Arrows show quest objectives well above or below you on the current map.
+- Timed gathering tooltips list available items.
 
 Improved
-- The search palette closes once a guided trip starts.
-- Chocobo porters, guilds and other game icons with a dark backing no longer get a black box around them.
+- Search keeps your selection while browsing.
+- Compact travel cards keep the destination and exact fare readable.
+- Quest headings, FATE panels, and pin controls fit smaller maps.
+- Busy maps and long search lists use less memory.
 
 Fixed
-- Some quest circles ignored the quest area colours. They now follow them.
-- Some quest areas, such as allied society quests, were invisible with the original icon style. They now show a question mark and their circle.
-- Search results and Quest Log destinations on some city maps pointed at the wrong spot.
+- Terrain and zoom recover when you change zones, and parent map art scales with its markers.
+- The game's Aethernet map stays hidden when you close Gratis Aethernet.
+- Travel rejects stale destinations and changed fares.
+- Panning or holding a button through confirmation no longer starts an unintended trip.
+- Saved pins survive a lower pin limit, and rejected flags preserve prior state.
 '''
