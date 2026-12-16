@@ -1,0 +1,21 @@
+[plugin]
+repository = "https://github.com/GitHixy/FateLimit.git"
+commit = "0406d04243c20382323f979734a5907a2e273ea8"
+owners = ["GitHixy"]
+project_path = "."
+changelog = """
+# Version 0.3.0 (now in Stable)
+
+FateLimit moves from Testing to Stable. What it does:
+
+- Draws the border of FATE areas in the world, in five styles: Aether ring, Barrier wall, Marching dashes, Crystal runes and FATE ember.
+- Shows borders always, or only when you get close to the edge of the FATE you're in.
+- Warns you as you near the edge: warning colour, an on-screen banner with the distance left and a marker on the closest point of the border.
+- Borders follow the ground, fade where terrain blocks your line of sight, and stay behind the game's windows and your own character.
+- Colour, thickness, height, spacing, glow and animation for every style, with a live preview. Open the settings with /fatelimit (or /fl); /fatelimit test places a practice FATE around you.
+"""
+
+# Parsed from PR disclosures (#9454, #9615, #9621). Highest declared level "copilot" in #9621.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
