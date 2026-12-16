@@ -1,9 +1,9 @@
 [plugin]
 repository = 'https://github.com/RokasKil/EmoteLog.git'
-commit = 'c2478659892b20fe33e647233c242d61cb05c8f2'
+commit = 'bb55bf554f5104eaef7572d89bd2983b90baf32d'
 owners = [ 'RokasKil' ]
 project_path = 'EmoteLog'
 changelog = """
- - Added my cat's ko-fi link
+ - Prevent the Emote Log window's opening stealing focus from other windows
 """
 
