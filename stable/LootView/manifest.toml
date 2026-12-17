@@ -1,13 +1,12 @@
 [plugin]
 repository = "https://github.com/GitHixy/LootView.git"
-commit = "b66324d543ce2e42bc8d24484c0d950b92934976"
+commit = "35cadb47a17c5fd2a2c4bf3bebe729d0e04456f4"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-# Version 1.6.7
+# Version 1.6.8
 
-- Priority items in the roll window: choose which kinds of item come first (mounts, orchestrion rolls, minions, Triple Triad cards, barding, emotes and hairstyles, fashion accessories, framer's kits or gear) in Settings > Tracking > Priority items, and drag them into your order. Items you still have to choose on always stay above the results; the priority sorts within each group.
-- The roll window preview now includes a mount, so you can see your priority list at work without entering a duty.
+- Unique items you already have: when the game offers you a Unique item that is already in your inventory, armoury chest or equipped gear, the roll window now shows a Unique badge and a warning, and greys out Need and Greed, which the game would reject. Pass still works.
 """
 
 # Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
