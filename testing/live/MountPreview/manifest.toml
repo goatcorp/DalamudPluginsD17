@@ -1,0 +1,10 @@
+[plugin]
+repository = "https://github.com/andromika/MountPreview.git"
+commit = "b52cba00d0d11c3aa591c5e88168b9bf60877585"
+owners = ["Andromika"]
+project_path = "MountPreview"
+changelog = "Initial release with all basic functionality."
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "Scaffolding, 'ticketing', and overall structure and basics were made manually, AI was heavily used for debugging and nailing down weird bugs and harness the plugin with memory readers to find where to properly find things, these debugging tools were all stripped away from the release version."
