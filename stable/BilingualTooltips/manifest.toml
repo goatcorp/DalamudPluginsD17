@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Elypha/BilingualTooltips.git"
-commit = "32009705fd008f089e73d47595fb8bbde5e7c191"
+commit = "b28792ed639eb19774c91bb259c82e965337f8d6"
 owners = ["Elypha"]
 project_path = "BilingualTooltips"
 changelog = "Type /btt changelog in game to see what's new."
