@@ -1,9 +1,6 @@
 [plugin]
 repository = "https://github.com/Elypha/SimpleMarketBoard.git"
-commit = "ff1694c987327142bc6ed80ffd92a3248e13f7cc"
+commit = "c431144cffcd767f971b035e9c8b82efc22cfe5e"
 owners = ["Elypha"]
 project_path = "SimpleMarketBoard"
-changelog = """
-v1.12.0.0
-- Fix a compatibility issue with Universalis.
-"""
+changelog = "Type /smb changelog in game to see what's new."
