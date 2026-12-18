@@ -2,7 +2,7 @@
 repository = "https://github.com/andromika/MountPreview.git"
 commit = "45e21aec4986cec685ddf399f4f7e2898b2a3c69"
 owners = ["Andromika"]
-project_path = "MountPreview"
+project_path = "."
 changelog = "Initial release with all basic functionality."
 [plugin.ai_disclosure]
 assets = false
