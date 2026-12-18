@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/andromika/MountPreview.git"
-commit = "b52cba00d0d11c3aa591c5e88168b9bf60877585"
+commit = "45e21aec4986cec685ddf399f4f7e2898b2a3c69"
 owners = ["Andromika"]
 project_path = "MountPreview"
 changelog = "Initial release with all basic functionality."
