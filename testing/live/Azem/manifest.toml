@@ -1,0 +1,8 @@
+[plugin]
+repository = "https://github.com/ItsSinister/Azem.git"
+commit = "fdba2400018bd7f9fb3fee49d3f28cefab9fb53b"
+owners = [
+    "ItsSinister",
+]
+project_path = "plugin"
+changelog = "Initial testing release — soft-engage raid companion with tagged matchmaking, role briefs, lingo, and private after-duty coaching."
