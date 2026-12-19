@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/NadyaNayme/TidyChat.git"
-commit = "653e3866e6d9ef47e25683c01d295f8638dce922"
+commit = "9ac92c67098b8eecc8c9cbe9b8b6d5e700dcbc71"
 owners = ["Kagekazu"]
 project_path = "TidyChat"
