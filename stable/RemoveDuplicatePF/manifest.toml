@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/pearstopher/FFXIV-Remove-PF-Duplicates.git"
+commit = "39f16f3d2fd15aa1e57a80d36f07758606aa33ed"
+owners = ["pearstopher"]
+project_path = "RemoveDuplicatePF"
+changelog = "First official release. Each repeated Party Finder ad is shown once with a [N] count of its copies, and the window title shows how many were hidden."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "This is my first Dalamud plugin and C# is new to me so I used AI to help make sure I was getting my project set up correctly and to create unit tests. I allowed Claude to analyze the debug log while I was testing the dev plugin in-game, and to generate code which I have reviewed and will of course continue to review. I made the icon manually in Photopea."
