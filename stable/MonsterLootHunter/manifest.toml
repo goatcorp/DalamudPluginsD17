@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/danielbrenom/MonsterLootHunter.git"
-commit = "1e603afc0c60d12c401eb6b7b360623dee766ebc"
+commit = "d2efb19b4a18d143bfcccf35aead58bba8e926e8"
 owners = [
     "danielbrenom",
 ]
 project_path = "MonsterLootHunter"
-changelog = """- Update for API 15
+changelog = """- Fixes on loot information parsing
  """
