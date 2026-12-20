@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/wrath16/PvpStats.git"
-commit = "fae03f5a95837edfd7e0b63d559e827f7497b973"
+commit = "e60f80dd8ce2d80050a178c184f121eff2376e23"
 owners = ["wrath16"]
 maintainers = ["rennalol"]
 project_path = "PvpStats"
 changelog = """
-* Updated time filter options.
+* Added MP and Guard status to Crystalline Conflict timeline knockout events.
 """
