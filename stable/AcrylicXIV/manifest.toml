@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/MapleRecall/AcrylicXIV.git"
-commit = "fd7c23fb56a84790ad4fdd649c36504d591c9497"
+commit = "3a5ba1b5c15e1d182c8373ce0d2127982130e160"
 owners = ["MapleRecall"]
 project_path = ""
-changelog = "- Fixed compatibility with ReShade / REST and Gaolbreak\n- Improved nameplate and target cursor exclusion so overlapping windows still blur properly\n- Added an option to exclude floating text"
+changelog = "- Fixed UI effect and Debug preview flashing when non-default gamma or color filtering is enabled\n- Added smooth effect fading when windows open and close"
 
 # Parsed from PR disclosures (#8991). Highest declared level "copilot" in #8991.
 [plugin.ai_disclosure]
