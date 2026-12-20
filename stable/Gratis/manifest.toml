@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/t3sco/Gratis.git"
-commit = "ec65a3eeef760402726a2843e3e83eab708afd63"
+commit = "4e1a45cfd1941ec838923a44587e8e315ebc0679"
 owners = ["t3sco"]
 project_path = "Gratis"
 changelog = '''
@@ -26,3 +26,7 @@ Fixed
 
 Want early Gratis updates? Testing builds get changes sooner and may have bugs or crashes. In /xlsettings → Experimental, enable Get plugin testing builds and save. In /xlplugins → Installed Plugins, right-click Gratis and select Receive plugin testing versions.
 '''
+[plugin.ai_disclosure]
+code = "copilot"
+assets = <false>
+context = "<Aided in implementation of code. All UI, layout and design decisions were designed by t3sco with no agents.>"
