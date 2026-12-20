@@ -1,8 +1,9 @@
 [plugin]
 repository = "https://github.com/karashiiro/TextToTalk.git"
-commit = "5b337b0e54be08446f5751fa226dc72d507d4e3b"
+commit = "c20fd6a09f0d309c02ffd5b3274e2c0802e920f4"
 project_path = "src/TextToTalk"
 owners = ["karashiiro"]
 changelog = """\
-- **Megaphone**: Always preserve angle-bracketed text (thanks `@barrcodes`!).
+- **General**: Normalize NPC chat messages internally to match dialogue boxes (thanks `@barrcodes`!).
+- **General (Dev)**: Publish IPC messages for TTS events (thanks `@marzent`!).
 """
