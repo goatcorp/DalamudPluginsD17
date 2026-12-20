@@ -28,5 +28,5 @@ Want early Gratis updates? Testing builds get changes sooner and may have bugs o
 '''
 [plugin.ai_disclosure]
 code = "copilot"
-assets = <false>
+assets = false
 context = "<Aided in implementation of code. All UI, layout and design decisions were designed by t3sco with no agents.>"
