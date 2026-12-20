@@ -1,12 +1,13 @@
 [plugin]
 repository = "https://github.com/GitHixy/LootView.git"
-commit = "35cadb47a17c5fd2a2c4bf3bebe729d0e04456f4"
+commit = "74e27ca5f1e2a1ddaaa51c830022cdd06642a865"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-# Version 1.6.8
+# Version 1.6.9
 
-- Unique items you already have: when the game offers you a Unique item that is already in your inventory, armoury chest or equipped gear, the roll window now shows a Unique badge and a warning, and greys out Need and Greed, which the game would reject. Pass still works.
+- Close the roll window when you're done (optional, Settings -> Tracking): once you've chosen Need, Greed or Pass on every open item, the roll window closes instead of waiting for everyone else, and opens again for the next drop.
+- With it on, choose whether the window comes back briefly to show who got each item, or stays closed until the next drop.
 """
 
 # Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
