@@ -1,0 +1,10 @@
+[plugin]
+repository = "https://github.com/angelofthepast/ChocoboCompanionGlamourPlates.git"
+commit = "5dbade72aeecb6a5d323082d004fe60585c766c7"
+owners = ["angelofthepast"]
+changelog = "First release."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "I used A.I. to write every line of code, but as for the architecture, design, UX, and logic, I was the one responsible for all of that."
