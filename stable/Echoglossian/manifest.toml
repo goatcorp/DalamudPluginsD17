@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/lokinmodar/Echoglossian.git"
-commit = "e8e48c9565d6ea20bef6d2fb21fe6da0dbbc3e95"
+commit = "75114d3c2f9fc3d42ccd44382607cb0eae568ae6"
 owners = ["lokinmodar"]
-changelog = "v4.2601.1213.0019\n - Choose custom native fonts and fill missing characters with bundled Noto fonts.\n - Use one-click recommended setup and native translation for more languages.\n - Preserve game icons and dialogue wrapping, with font preparation in the background.\n - Follow the illustrated configuration guides and updated documentation."
+changelog = "v4.2601.1221.0006\n - Keep FATE notifications centered and size map tooltips to fit their text.\n - Translate duty and FATE objectives as they advance and keep the level sync control inside the HUD.\n - Keep JournalDetail translated when switching quests and make the full history scrollable.\n - Reuse cached ScenarioTree titles and restore original text when translation stops."
 
 # Parsed from PR disclosures (#8510, #8674, #8675, #8789, #9006, #9009, #9026, #9027, #9031, #9125, #9151, #9163, #9177, #9183, #9207, #9213, #9271, #9547, #9625). Highest declared level "auto" in #9031.
 [plugin.ai_disclosure]
