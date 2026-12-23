@@ -1,14 +1,16 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "adc928d58b1fb72c76d087309fefaeb0e9a35755"
+commit = "c0173da53086fb1fd9f4537d1c15ab436ca3747c"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Added: "Fixed spot on screen" anchor (Motion tab). A category can appear at the same place on your screen, like the game's own buff and debuff text, instead of following a character. Set the spot with Screen X and Y; a marker shows it while you edit.
-- Added: Test in world can play only the kinds you pick. The filter button next to it has quick picks (crits and direct hits, damage over time, healing...) or a tick for every category.
-- Added: works with Gaolbreak. While it's loaded, numbers are drawn in an invisible window it can layer with the game's UI instead of ending up hidden under it. General, Draw layer to choose by hand.
-- Changed: sounds of actions split by Multi-hit now play when their numbers appear, so they stay in time with delayed hits. Choose the first hit, the last hit or every hit (Sounds, Multi-hit actions), with a separate choice for positionals.
-- Added: "Positionals on top" (Sounds). A positional's sound can play together with the hit's own sound instead of replacing it.
+- Added: damage and healing over time can add up into one number that stays on the target and plays out when the ticks stop. In the preset editor, turn on Merge hits for that category, then "Until the effect ends".
+- Added: a number coloured by a positional now also takes the outline colour and width of the positional's style. General, Positional outline turns it off.
+- Added: letter spacing for captions, separate from the number's.
+- Added: a caption left or right of the number can line up with its top, centre or bottom.
+- Improved: captions beside the number are centred on the digits themselves; with some fonts they sat too high.
+- Fixed: captions and text in the Interface font no longer blur at large sizes.
+- Fixed: blurry titles and values in HitSpark's own windows, like the cards in Diagnostics.
 """
 
 # Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.
