@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/NotNite/cl_showpos.git"
-commit = "dfb6929be9e4a9dc8ad8ba4f7335153e2f85b01f"
+commit = "10ae330d62a09388d50023e82ea6860d3130e3c4"
 owners = ["NotNite"]
 project_path = "cl_showpos"

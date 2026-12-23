@@ -1,0 +1,6 @@
+[plugin]
+repository = "https://github.com/SheepGoMeh/CrowdFix.git"
+owners = [ "SheepGoMeh",]
+project_path = ""
+commit = "2900bee42076a535985437eb282cc3f5283b1891"
+changelog = "Initial release"

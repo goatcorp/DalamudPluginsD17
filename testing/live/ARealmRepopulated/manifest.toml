@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/NetStyx/ARealmRepopulated.git"
-commit = "9d1ae549911a3ad625b4218761c66b51506aec79"
+commit = "1a87676e1bc08c8a649e61fc6714e0b969b0e1be"
 project_path = "ARealmRepopulated"
 owners = [ "NetStyx" ]

@@ -1,12 +1,17 @@
 [plugin]
 repository = "https://github.com/electr0sheep/ItemVendorLocation.git"
-commit = "ee5417a7e3645e322d53e6ae84584c2897c607b3"
+commit = "3b16124dc150654137c68c030227e11852922784"
 owners = [
     "electr0sheep",
     "Nukoooo",
 ]
 project_path = "ItemVendorLocation"
 changelog = """
-- Fix ChatLog context menu
+- Add different shop highlighting option
+- Fix various highlighting problems
+- Add option to exclude Irregular Tomestone vendors
 """
-version = "2.14.0.1"
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "Since commit 9739501dea5b0ba55025e5f76706e0ccebd6e75b, I used Claude Code to clear out the issue backlog and implement a series of improvements I have been wanting to make, but never had the time for. Nothing before that commit used any AI. All code is reviewed and tested by me before commit."

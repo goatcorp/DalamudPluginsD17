@@ -1,10 +1,14 @@
 [plugin]
 repository = "https://github.com/GitHixy/HitSpark.git"
-commit = "771cf3b1a2f691c0f36e1732ff2f55e3ab8bd6fc"
+commit = "adc928d58b1fb72c76d087309fefaeb0e9a35755"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-- Fixed: Phantom EXP in the Occult Crescent showed a small, wrong number instead of the EXP your phantom job actually gained.
+- Added: "Fixed spot on screen" anchor (Motion tab). A category can appear at the same place on your screen, like the game's own buff and debuff text, instead of following a character. Set the spot with Screen X and Y; a marker shows it while you edit.
+- Added: Test in world can play only the kinds you pick. The filter button next to it has quick picks (crits and direct hits, damage over time, healing...) or a tick for every category.
+- Added: works with Gaolbreak. While it's loaded, numbers are drawn in an invisible window it can layer with the game's UI instead of ending up hidden under it. General, Draw layer to choose by hand.
+- Changed: sounds of actions split by Multi-hit now play when their numbers appear, so they stay in time with delayed hits. Choose the first hit, the last hit or every hit (Sounds, Multi-hit actions), with a separate choice for positionals.
+- Added: "Positionals on top" (Sounds). A positional's sound can play together with the hit's own sound instead of replacing it.
 """
 
 # Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.

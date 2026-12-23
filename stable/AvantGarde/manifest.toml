@@ -1,13 +1,12 @@
 [plugin]
 repository = "https://github.com/NeNeppie/AvantGarde.git"
-commit = "81745cbbc48e1aee65315111393d78639abe7d25"
+commit = "969e93af79a5212759c8641e343311f6e52d3107"
 owners = ["NeNeppie"]
 project_path = "AvantGarde"
 changelog = """
-- Added information on acquisition methods for some items.
-  - Sources currently available: Crafting, NPC Gil Shops, Marketboard, Duty Chests, Online Store.
-  - More sources coming SoonTM.
-- Moved to IAsyncDalamudPlugin.
-- Added a Ko-fi button.
+- Added "Exchange" acquisition method for items obtained through myriad npc shops.
+  - Will show up multiple times if the item can be bought with multiple types of currencies.
+- Added "Treasure" acquisition method for items potentially found in Field Ops treasure chests.
+  - Eurkea bunny fates, occult pots, occult bunnies and standard occult treasure chests (the ones detected with Treasuresight)
 """
 

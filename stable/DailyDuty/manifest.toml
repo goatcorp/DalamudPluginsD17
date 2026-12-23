@@ -1,5 +1,10 @@
 [plugin]
 repository = "https://github.com/MidoriKami/DailyDuty.git"
-commit = "a27538b50396f10b5bc889b39363c2692daa1f6a"
+commit = "e0a2d152830b538e7b4f53056e9fa3549495da43"
 owners = [ "MidoriKami",]
 project_path = "DailyDuty"
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "AI is used on demand to help with debugging or bulk editing/refactoring of code and ui to save time."

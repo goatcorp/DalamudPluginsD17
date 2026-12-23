@@ -1,0 +1,25 @@
+[plugin]
+repository = "https://github.com/t3sco/Gratis.git"
+commit = "5ade49e869c6a40b6fba23b544378d6186ed4e19"
+owners = ["t3sco"]
+project_path = "Gratis"
+changelog = '''
+Gratis 0.1.4.1
+
+New
+- Arrows show quest objectives well above or below you on the current map.
+- Timed gathering tooltips list available items.
+
+Improved
+- Search keeps your selection while browsing.
+- Compact travel cards keep the destination and exact fare readable.
+- Quest headings, FATE panels, and pin controls fit smaller maps.
+- Busy maps and long search lists use less memory.
+
+Fixed
+- Terrain and zoom recover when you change zones, and parent map art scales with its markers.
+- The game's Aethernet map stays hidden when you close Gratis Aethernet.
+- Travel rejects stale destinations and changed fares.
+- Panning or holding a button through confirmation no longer starts an unintended trip.
+- Saved pins survive a lower pin limit, and rejected flags preserve prior state.
+'''
