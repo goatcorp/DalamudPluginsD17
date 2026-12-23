@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/H3ATS1NK/PrimeChat.git"
-commit = "4ea3135a5fd2ee5adef8a93cddb46f5e834ad6ba"
+commit = "009cb9ab4bc026fe64de9978154389fbf477159e"
 owners = ["H3ATS1NK"]
 changelog = """
 Prime Chat adds resizable text, separate tell tabs, local history search and an optional desktop window.
