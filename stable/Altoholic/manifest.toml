@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Sohtoren/Altoholic.git"
-commit = "66dc939e6a60e3cf97ef2f1c530a7c6ae001459f"
+commit = "5579e60bb56322b8b5094f8084dab2e06274a7a3"
 owners = ["Sohtoren"]
 project_path = "Altoholic"
 changelog = """\
-- **Progress**: Add Starlight Celebration 2026 event and rewards
+- **Progress**: Add missing Starlight sled reward"
 """
