@@ -1,9 +1,9 @@
 [plugin]
 repository = "https://github.com/ZoliSoft/HotbarLockAnywhere.git"
-commit = "b4161c99573a83b1253c2807d5f97dc0d75383fe"
+commit = "f786e31b5ae3fe2fa3c2c293db98df1f439c7b2b"
 owners = ["ZoliSoft"]
 project_path = "HotbarLockAnywhere"
-changelog = "Initial public testing release."
+changelog = "Initial public testing release. Supports Hotbar 1 and the cross hotbar (gamepad mode), each with its own padlock position."
 
 [plugin.ai_disclosure]
 assets = false
