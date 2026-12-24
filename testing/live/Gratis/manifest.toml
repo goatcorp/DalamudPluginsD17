@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/t3sco/Gratis.git"
-commit = "c814ae10c6d7fecd29891a9063bff88475bd34fa"
+commit = "22f3e0191170192206cdc07c05694dcb20577be2"
 owners = ["t3sco"]
 project_path = "Gratis"
