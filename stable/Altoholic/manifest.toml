@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Sohtoren/Altoholic.git"
-commit = "5579e60bb56322b8b5094f8084dab2e06274a7a3"
+commit = "c718fb94cef42d9f89b727f7c2a1e008d6aba7ff"
 owners = ["Sohtoren"]
 project_path = "Altoholic"
 changelog = """\
-- **Progress**: Add missing Starlight sled reward"
+- **Progress**: Add Heavensturn 2027"
 """
