@@ -1,0 +1,13 @@
+[plugin]
+repository = "https://github.com/H3ATS1NK/PrimeChat.git"
+commit = "316a6c6d517f5fd261f2da17a4e15b0fbd0b6f46"
+owners = ["H3ATS1NK"]
+changelog = """
+Prime Chat adds resizable text, separate tell tabs, local history search and an optional desktop window.
+Right-click a player name to open the game's player menu. Combat messages stay in the live feed.
+New history and scene exports skip battle messages. You can exclude tells or turn saving off in Settings > History.
+"""
+
+[plugin.ai_disclosure]
+assets = true
+code = "auto"
