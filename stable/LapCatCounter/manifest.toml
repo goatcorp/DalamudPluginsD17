@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/PinkKittyCatte/LapCatCounter.git"
-commit = "5affaff0cac96e48b1a97adbdab56f61053ad2e5"
+commit = "d74ccb6f4be93fc8c69b6c1c8b44be513c93f4ae"
 owners = ["PinkKittyCatte"]
 project_path = "LapCatCounter"
-changelog = "v1.1.3.1 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup. Edit: Fixed menu close/collapse buttons being weird."
+changelog = "v1.1.3.2 Added a calendar to track laps, 2 new achievements for said calendar, a changelog window, and settings to disable notifications and unwanted features. Meow."
