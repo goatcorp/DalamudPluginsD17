@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Styr1x/Browsingway.git"
-commit = "77f4c66dff8fd2de5a8bd9f90e0e284f56a90406"
+commit = "4a6c91cd247eb1f4bae06370ac22a2e870cf9850"
 owners = ["Styr1x"]
 project_path = "Browsingway"
 changelog = """\
