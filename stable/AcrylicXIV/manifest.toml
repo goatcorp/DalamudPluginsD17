@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/MapleRecall/AcrylicXIV.git"
+commit = "3a5ba1b5c15e1d182c8373ce0d2127982130e160"
+owners = ["MapleRecall"]
+project_path = ""
+changelog = "- Fixed UI effect and Debug preview flashing when non-default gamma or color filtering is enabled\n- Added smooth effect fading when windows open and close"
+
+# Parsed from PR disclosures (#8991). Highest declared level "copilot" in #8991.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

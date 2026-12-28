@@ -1,0 +1,12 @@
+[plugin]
+repository = "https://github.com/Bronya-Rand/ProxyPlayer.git"
+commit = "35963047f5b4d30c81e536a0216ebbf517c9e3bb"
+owners = [
+	"Bronya-Rand"
+]
+project_path="ProxyPlayer"
+
+# Parsed from PR disclosures (#9180). Highest declared level "assist" in #9180.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

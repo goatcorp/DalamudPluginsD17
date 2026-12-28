@@ -5,38 +5,28 @@ on:
       - 'stable/**/*.toml'
       - 'testing/**/*.toml'
 
+permissions:
+  contents: read
+
 jobs:
   lint-manifest:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
       with:
-        fetch-depth: 0
+        # PR merge commit and parents so HEAD^1 is the base
+        fetch-depth: 2
 
-#    - name: Get changed files
-#      id: changed-files
-#      uses: tj-actions/changed-files@v24
-#      with:
-#        separator: ","
-#        files: |
-#          stable/**/*.toml
-#          testing/**/*.toml
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.13'
 
-#    - name: Setup Python 3.10
-#      uses: actions/setup-python@v4
-#      with:
-#        python-version: '3.10'
+    - name: Install python deps
+      run: python -m pip install pydantic==1.9.1
 
-#    - name: Install python deps
-#      run: python -mpip install pydantic==1.9.1 toml==0.10.2
-
-      # for this to work, `,` has to be a banned character for filepaths.
-#    - name: Validate changed manifests
-#      run: |
-#        manifests="${{ steps.changed-files.outputs.all_changed_files }}"
-#        IFS=','
-#        for manifest in $manifests; do
-#          echo "Validating '$manifest'"
-#          python -mpyckager validate "${manifest}"
-#        done
-  
+    - name: Validate changed manifests
+      run: |
+        set -o pipefail
+        git diff -z --name-only --diff-filter=d HEAD^1 HEAD -- \
+          ':(glob)stable/**/*.toml' ':(glob)testing/**/*.toml' |
+          xargs -0 -r python -m pyckager validate

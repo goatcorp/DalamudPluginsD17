@@ -1,0 +1,15 @@
+[plugin]
+repository = "https://github.com/GitHixy/FateLimit.git"
+commit = "37f719c2c0ebf000db3b6cc5df335a0dcac68816"
+owners = ["GitHixy"]
+project_path = "."
+changelog = """
+# Version 0.3.1
+
+- Fixed: with Hide behind game UI on, panels that other plugins place on screen (such as DailyDuty's todo list and timers) no longer hide the border across a large area between them. The border now only stays behind each panel.
+"""
+
+# Parsed from PR disclosures (#9454, #9615, #9621). Highest declared level "copilot" in #9621.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

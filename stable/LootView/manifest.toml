@@ -1,9 +1,16 @@
 [plugin]
 repository = "https://github.com/GitHixy/LootView.git"
-commit = "7948f38adfa1cdb051a9740548be0ff356d2c4a5"
+commit = "74e27ca5f1e2a1ddaaa51c830022cdd06642a865"
 owners = ["GitHixy"]
 project_path = "."
 changelog = """
-# Version 1.3.2
-- Blacklist Bug Fix
+# Version 1.6.9
+
+- Close the roll window when you're done (optional, Settings -> Tracking): once you've chosen Need, Greed or Pass on every open item, the roll window closes instead of waiting for everyone else, and opens again for the next drop.
+- With it on, choose whether the window comes back briefly to show who got each item, or stays closed until the next drop.
 """
+
+# Parsed from PR disclosures (#9392, #9398, #9405, #9424, #9434, #9495, #9511, #9532, #9572, #9592). Highest declared level "copilot" in #9405. AI-assisted assets disclosed in #9405.
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"

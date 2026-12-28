@@ -1,8 +1,9 @@
 [plugin]
 repository = "https://github.com/wrath16/PvpStats.git"
-commit = "2c8c3136225dea26851a2cae8482d011611467fb"
-owners = ["wrath16", "rennalol"]
+commit = "f250b71bfda0ecfcb4d450daf76e5ce3d91643a2"
+owners = ["wrath16"]
+maintainers = ["rennalol"]
 project_path = "PvpStats"
 changelog = """
-* Patch 7.5 update.
+* Adds total and effective shield tracking to Crystalline Conflict matches.
 """

@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/brosesarered/Drawers.git"
+commit = "4dd1012efa66b177fa4303ff08e1fc6a6ac47555"
+owners = ["brosesarered"]
+project_path = "Drawers"
+changelog = "Fixed being unable to dismount."
+
+# Parsed from PR disclosures (#8739). Highest declared level "assist" in #8739.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

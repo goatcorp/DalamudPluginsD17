@@ -10,3 +10,8 @@ changelog = """
 * Support for field operations
 * Update the 'Save Current Waymarks' button to be disabled when it shouldn't work
 """
+
+# Parsed from PR disclosures (#8207). Highest declared level "none" in #8207.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

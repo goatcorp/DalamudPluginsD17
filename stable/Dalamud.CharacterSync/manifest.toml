@@ -1,12 +1,10 @@
 [plugin]
 repository = "https://github.com/Xpahtalo/Dalamud.CharacterSync.git"
-commit = "2a9f15e52b833d7b4c36be111bd9aff3d3411403"
+commit = "dd6f66af2527e175210cb5fbfb8ae0e86704576d"
 owners = [
-	"goaaats",
-	"reiichi001",
 	"Xpahtalo"
 ]
 project_path = "Dalamud.CharacterSync"
-changelog = """You can now configure how many backups are saved. There's also a button in the /pcharsync menu to open up the backups folder for easier access.
-Patch 7.5/API15 support.
+changelog = """
+Fixed file hook after last FFXIV update broke it.
 """

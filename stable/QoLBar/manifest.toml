@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/UnknownX7/QoLBar.git"
-commit = "eb1da5f93f56cd2ff43316fdb96cc3712abec519"
+commit = "a63a5a75f899259ceab3a6794f87cf1f410e3bf7"
 owners = [ "UnknownX7" ]
 changelog = '''
-- Fixed CS change'''
+- Fixed for 7.58h (Thanks to OmegaJackie)'''

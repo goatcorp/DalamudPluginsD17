@@ -1,9 +1,14 @@
 [plugin]
 repository = "https://github.com/powellad/Toastingway.git"
-commit = "0f663ca110f02ca4058b4c02fc0d9243e49f7f34"
+commit = "90e45bb73a98fe14078bb755209f3b51e8750078"
 owners = ["powellad"]
 project_path = "ToastingwayPlugin"
-version = "1.3.0.2"
+version = "2.0.0.0"
 changelog = """
-Update to Dalamud API 14 and .NET 10.
+Added custom card notifier.
 """
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "Scaffolding and generation of unit tests and implementation of ImGui card notifier."

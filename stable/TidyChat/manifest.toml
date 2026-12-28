@@ -1,8 +1,5 @@
 [plugin]
 repository = "https://github.com/NadyaNayme/TidyChat.git"
-commit = "4219294e483768088952bde3ca9b2dd379186698"
-owners = [
-    "NadyaNayme",
-]
+commit = "996f1d8afefa73c64d3973b4a559e681769b9c9d"
+owners = ["Kagekazu"]
 project_path = "TidyChat"
-changelog = "API Bump"

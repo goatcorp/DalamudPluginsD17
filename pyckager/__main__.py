@@ -2,8 +2,7 @@
 from sys import exit, stderr
 from argparse import ArgumentParser, ArgumentTypeError
 from pathlib import Path
-
-import toml
+import tomllib
 
 from pyckager.models import Manifest
 from pydantic import ValidationError
@@ -47,16 +46,20 @@ def validate_manifests(**kwargs) -> bool:
     """
     manifests: list[Path] = kwargs.get('manifests')
 
-    for manifest in manifests:
-        with open(manifest, 'r', encoding='utf-8') as f:
-            manifest_dict = toml.loads(f.read())
-        try:
-            manifest = Manifest(**manifest_dict)
-        except ValidationError as e:
-            print(e, file=stderr)
-            return False
+    valid = True
+    for path in manifests:
+        if path.name != 'manifest.toml':
+            print(f"{path}: file must be named 'manifest.toml'", file=stderr)
+            valid = False
 
-    return True
+        try:
+            # allow bom
+            Manifest(**tomllib.loads(path.read_text(encoding='utf-8-sig')))
+        except (OSError, UnicodeDecodeError, tomllib.TOMLDecodeError, ValidationError) as e:
+            print(f'{path}: {e}', file=stderr)
+            valid = False
+
+    return valid
 
 
 def main() -> int:

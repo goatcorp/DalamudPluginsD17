@@ -6,3 +6,8 @@ project_path = "Browsingway"
 changelog = """\
 - Api 15
 """
+
+# Parsed from PR disclosures (#8384). Highest declared level "none" in #8384.
+[plugin.ai_disclosure]
+assets = false
+code = "none"

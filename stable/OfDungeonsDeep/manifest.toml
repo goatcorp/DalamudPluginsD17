@@ -1,12 +1,13 @@
 [plugin]
 repository = "https://github.com/NotNite/OfDungeonsDeep.git"
-commit = "6be9f0ad84b5a4c94c37c9b7beffa4e52143e53e"
+commit = "1f92fbfc46a56d2e1c82a8e652e5f8f669add4a1"
 owners = ["NotNite", "MidoriKami"]
 maintainers = ["MKhayle"]
 project_path = "OfDungeonsDeep"
 changelog = """
 ###
--# - API 15 update
--# - Text can now wrap in ability descriptions (thanks iago-ca)
--# - Updated compendium data, thanks to the compendium contributors :pray: 
+- Fixed the Deep Dungeon selection in the Dex
+- WAR Nuppeppo & MNK Nuppeppo swapped as they were incorrectly recognized
+- Fixed Nybeth Obdilord not having any notes 
+- Added a small descriptive text for floors without any notes for them (Orthos 50-60 & 60-70, notably)
 """

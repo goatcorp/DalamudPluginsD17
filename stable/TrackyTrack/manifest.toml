@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Infiziert90/TrackyTrack.git"
-commit = "4cf33c5d7103a0da66fa85acb90292960dcb353e"
+commit = "c413c0499f2bb786bd18c2df9999b8320f03a2f8"
 owners = [
     "Infiziert90",
 ]

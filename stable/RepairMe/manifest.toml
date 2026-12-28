@@ -1,5 +1,11 @@
 [plugin]
 repository = "https://github.com/chalkos/RepairMe.git"
-commit = "f1bfe94bb424ee54fd2c3e7e7cb4f6f50f6ac74f"
-owners = [ "chalkos" ]
+commit = "5d65a19ddfd23ef45e7cb94cfb81bcb399059451"
+owners = [ "SamuraiKal", "chalkos" ]
 project_path = "RepairMe"
+changelog = "v2.1.1: Condition and spiritbond entries in the server info bar (DTR) start hidden on install or upgrade. Enable either entry in RepairMe or Dalamud. Both settings stay in sync, and your label preferences are preserved."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "GitHub Copilot (2.0.0) and Devin CLI (2.0.1 through 2.1.1) wrote most of the code. For 2.1.1 I directed the DTR changes and tested both settings interfaces and persistence across game restarts in game. Devin CLI implemented the changes and regression tests. The original icon and screenshots are not AI-generated."

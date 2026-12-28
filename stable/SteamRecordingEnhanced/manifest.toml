@@ -1,8 +1,8 @@
 [plugin]
 repository = 'https://github.com/RokasKil/SteamRecordingEnhanced.git'
-commit = 'fcbbeb25ee5f29a08a038791ca217fc80d977260'
+commit = '051d26aec7959380ac64f5f228a124eb081f921e'
 owners = [ 'RokasKil' ]
 project_path = 'SteamRecordingEnhanced'
 changelog = """
-- 7.5 and API15 update
+ - Added my cat's ko-fi link
 """

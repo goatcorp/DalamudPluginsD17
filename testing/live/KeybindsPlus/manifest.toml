@@ -1,0 +1,12 @@
+[plugin]
+repository = "https://github.com/Bronya-Rand/KeybindsPlus.git"
+commit = "3dffe969b0d5c7bdb00089c52b698bb4daa7b85e"
+owners = [
+	"Bronya-Rand"
+]
+project_path="KeybindsPlus"
+
+# Parsed from PR disclosures (#9374). Highest declared level "assist" in #9374.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

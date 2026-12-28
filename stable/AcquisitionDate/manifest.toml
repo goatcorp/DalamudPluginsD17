@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Glyceri/AcquisitionDate.git"
-commit = "54087e5f883d75a31c6389300cc5a2a5c116cc71"
+commit = "81e0e3f56a29af6503980765764454095a7dcb62"
 owners = ["Glyceri",]
 	changelog = """
-[1.2.0.0]
-API15
+[1.2.1.1]
+Fixes achievements not capturing properly.
 """

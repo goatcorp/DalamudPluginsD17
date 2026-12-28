@@ -7,3 +7,8 @@ version = "1.0.9.1"
 changelog = """
 - fix imgui auto-translate rendering when unfocused
 """
+
+# Parsed from PR disclosures (#8533, #8593). Highest declared level "copilot" in #8593.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

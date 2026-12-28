@@ -1,8 +1,9 @@
 [plugin]
 repository = "https://github.com/devckuw/DiscordBotFFXIV.git"
-commit = "63f4e96c65124c697a588ce64036c94506c62b88"
+commit = "d207439686cccf95977dbebbffb474558fcbe2f5"
 owners = ["devckuw"]
 project_path = "DiscordBotFFXIV"
 changelog = """
-API 15
+v1.1.2.5:
+update to add support of obfuscated channels on discord
 """

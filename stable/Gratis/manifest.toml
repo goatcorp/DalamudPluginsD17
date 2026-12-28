@@ -1,0 +1,32 @@
+[plugin]
+repository = "https://github.com/t3sco/Gratis.git"
+commit = "4e1a45cfd1941ec838923a44587e8e315ebc0679"
+owners = ["t3sco"]
+project_path = "Gratis"
+changelog = '''
+Gratis 0.1.4.2
+
+New
+- Gratis Aethernet with stop search, shortcuts and guided trips.
+- Copy flag links, customise more map colours and see quest elevation arrows.
+- Timed gathering spots list available items.
+
+Improved
+- Search keeps your selection and does less work while typing.
+- Compact cards keep the destination and fare readable.
+- Crowded maps use less memory and layered maps tint sooner.
+- The Quest Log does less work in the background.
+
+Fixed
+- Terrain, markers and zoom stay aligned when changing maps.
+- The game's Aethernet map stays hidden when closing Gratis Aethernet.
+- Travel rejects changed fares, stale destinations and accidental presses.
+- Saved pins survive lower limits and failed flags preserve prior state.
+- Stacked party tooltips and same-name quest selection show the right entries.
+
+Want early Gratis updates? Testing builds get changes sooner and may have bugs or crashes. In /xlsettings → Experimental, enable Get plugin testing builds and save. In /xlplugins → Installed Plugins, right-click Gratis and select Receive plugin testing versions.
+'''
+[plugin.ai_disclosure]
+code = "copilot"
+assets = false
+context = "<Aided in implementation of code. All UI, layout and design decisions were designed by t3sco with no agents.>"

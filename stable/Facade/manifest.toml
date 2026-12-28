@@ -1,8 +1,4 @@
 [plugin]
 repository = "https://github.com/keifufu/Facade.git"
-commit = "88aad4af03b7d30a588b9a13ea882daa8b8facc2"
+commit = "25a0c74726c57e3bd5d02df0a19d4502aa59edb8"
 owners = ["keifufu"]
-project_path = "."
-changelog = """
-- Updated for 7.5/API15
-"""

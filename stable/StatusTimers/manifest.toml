@@ -1,6 +1,11 @@
 [plugin]
 repository = "https://github.com/Zeffuro/StatusTimers.git"
-commit = "d06ceeb28db7bd937f156a35df5e8365d06171c1"
+commit = "7ed5f559fc718f30617f1146fe49b27072d0c762"
 owners = ["Zeffuro"]
 
 project_path = "StatusTimers"
+
+[plugin.ai_disclosure]
+assets = false
+code = "assist"
+context = "I use AI on-demand for bulk refactoring of boilerplate code, debugging, more natural wording and for help with math at times."

@@ -1,9 +1,9 @@
 [plugin]
 repository = 'https://github.com/RokasKil/EmoteLog.git'
-commit = '4352901e6b647f265814c4a03e67af105de11f46'
+commit = 'bb55bf554f5104eaef7572d89bd2983b90baf32d'
 owners = [ 'RokasKil' ]
 project_path = 'EmoteLog'
 changelog = """
-- 7.5 and API15 update
+ - Prevent the Emote Log window's opening stealing focus from other windows
 """
 

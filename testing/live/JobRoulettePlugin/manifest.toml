@@ -1,0 +1,16 @@
+[plugin]
+repository = "https://github.com/sleeds2/jobroulette.git"
+commit = "d4e892ac30564d966c8cfbb253d0e6a8c620ad25"
+owners = ["sleeds2"]
+maintainers = ["mchudoba"]
+project_path = "JobRoulettePlugin"
+changelog = """\
+**Update**: Added a main plugin window for ease-of-use.
+- All Roulette actions have been added as buttons to this main UI.
+- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. 
+"""
+
+# Parsed from PR disclosures (#8667, #8760, #8776, #8833, #8858, #8901, #8902, #9004, #9025, #9100, #9128, #9146, #9150, #9184, #9626, #9631, #9637). Highest declared level "copilot" in #9637.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

@@ -1,0 +1,10 @@
+[plugin]
+repository = "https://github.com/lokinmodar/Echoglossian.git"
+commit = "49bf066bcbbb5e4dc331ca7d2952ed850509e547"
+owners = ["lokinmodar"]
+changelog = "testing v4.2601.0516.1300 \n changes:\n - LLM rework: dialogue-family override, translator debugger, and context-aware dialogue routing\n - custom OpenAI-compatible provider support, dynamic live model lists, and structured dialogue groundwork"
+
+# Parsed from PR disclosures (#8510, #8674, #8675, #8789, #9006, #9009, #9026, #9027, #9031, #9125, #9151, #9163, #9177, #9183, #9207, #9213, #9271, #9547, #9625). Highest declared level "auto" in #9031.
+[plugin.ai_disclosure]
+assets = false
+code = "auto"

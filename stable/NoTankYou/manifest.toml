@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/MidoriKami/NoTankYou.git"
-commit = "64907d493adb13edb74bfb62f4df0fbe94d09e0d"
+commit = "9e67b211d171c24dc0def7e8c56eafb7dabd4db7"
 owners = [ "MidoriKami",]
 project_path = "NoTankYou"

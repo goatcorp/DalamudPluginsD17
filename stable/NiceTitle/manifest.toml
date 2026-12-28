@@ -1,0 +1,16 @@
+[plugin]
+repository = "https://github.com/megurte/NiceTitle.git"
+commit = "dc9d26dc182444989c47d676a9d834a5e2759901"
+owners = [
+    "megurte"
+]
+project_path = "NiceTitle"
+version = "1.0.0.0"
+changelog = """
+Version 1.0.0.0:
+  - Titles on player nameplates colored by rarity: Rare, Epic, Legendary, Ultimate
+  - Animated rainbow for Ultimate titles
+  - Rarity from a baked FFXIV Collect snapshot, no network requests
+  - Per-rarity toggles with ownership share in settings
+  - Reduced nameplate flashing while titles animate
+"""

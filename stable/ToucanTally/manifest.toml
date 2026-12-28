@@ -1,0 +1,19 @@
+[plugin]
+repository = "https://github.com/astraeaffxiv/ToucanTally.git"
+commit = "e34c4c3bdcc8f012e8ed01a365e2ee10e79fca44"
+owners = ["astraeaffxiv"]
+project_path = "ToucanTally"
+changelog = """
+Toucan Tally is out of testing and now available to everyone.
+
+Toucan Tally replaces the numbers that float over characters. It hides the game's own flying text and pop-up text, and shows the same hits, heals and buffs in boxes that you place on your screen yourself. It is based on the World of Warcraft addon Parrot.
+
+- Three boxes to start with: Outgoing, Incoming and Notifications. Add your own, and send each kind of event to the box you want.
+- Every text shows the icon of the skill or status behind it.
+- Crits, crit direct hits and killing blows zoom in and stay on screen for a moment.
+- Repeated hits of the same skill merge into one line, such as an AoE that hits five enemies.
+- Font, size, outline and animation per box, and filters to hide skills or small numbers.
+- Boxes snap to each other and to the screen while you drag them, with guide lines to help you line things up.
+
+/toucan opens the settings. /toucan move lets you place the boxes.
+"""

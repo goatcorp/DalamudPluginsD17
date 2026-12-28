@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Infiziert90/BetterPartyFinder.git"
-commit = "eb7816d10e2329a87819070ac16a2a77e882488e"
+commit = "2a3d37b3e9754ed20949eb726f63f8d967b603f2"
 owners = [
   "Infiziert90"
 ]

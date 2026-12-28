@@ -1,0 +1,14 @@
+[plugin]
+repository = "https://github.com/meoiswa/Sundried.git"
+commit = "419f8baa13d60dee54f6e9604cd74b01efb589ff"
+owners = ["meoiswa"]
+project_path = "Sundried"
+changelog = """
+Version 1.0.1.0:
+ - Icon by SnoodleWolfieB
+"""
+
+# Parsed from PR disclosures (#8968). Highest declared level "copilot" in #8968. Level from meoiswa/Sundried AI-DECLARATION.md referenced in #8968.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

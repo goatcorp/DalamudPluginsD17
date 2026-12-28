@@ -1,0 +1,17 @@
+[plugin]
+repository = "https://github.com/RajahOmen/Karaoke.git"
+commit = "519c7b8661892c1481bd2d55477dc7ffc7868223"
+owners = ["RajahOmen"]
+project_path = "Karaoke"
+changelog = """\
+**Fixed**
+- Issue where plugin window would adjust itself offscreen on start
+
+**Added**
+- Config option to explicitly set the lyric window grow direction
+"""
+
+# Parsed from PR disclosures (#8985). Highest declared level "assist" in #8985.
+[plugin.ai_disclosure]
+assets = false
+code = "assist"

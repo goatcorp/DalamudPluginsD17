@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Felscream/DragoonMayCry.git"
-commit = "58ba3f28f746199fa8f18abc7e53fd48bd774323"
+commit = "12daccfb040bd91425f30f2981286951d9a5b55b"
 owners = ["Felscream"]
 project_path = "DragoonMayCry"
 changelog = """
-- API 15 update
+- Reduced audio latency
 """

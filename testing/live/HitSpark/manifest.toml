@@ -1,0 +1,19 @@
+[plugin]
+repository = "https://github.com/GitHixy/HitSpark.git"
+commit = "c0173da53086fb1fd9f4537d1c15ab436ca3747c"
+owners = ["GitHixy"]
+project_path = "."
+changelog = """
+- Added: damage and healing over time can add up into one number that stays on the target and plays out when the ticks stop. In the preset editor, turn on Merge hits for that category, then "Until the effect ends".
+- Added: a number coloured by a positional now also takes the outline colour and width of the positional's style. General, Positional outline turns it off.
+- Added: letter spacing for captions, separate from the number's.
+- Added: a caption left or right of the number can line up with its top, centre or bottom.
+- Improved: captions beside the number are centred on the digits themselves; with some fonts they sat too high.
+- Fixed: captions and text in the Interface font no longer blur at large sizes.
+- Fixed: blurry titles and values in HitSpark's own windows, like the cards in Diagnostics.
+"""
+
+# Parsed from PR disclosures (#9453). Highest declared level "copilot" in #9453.
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"

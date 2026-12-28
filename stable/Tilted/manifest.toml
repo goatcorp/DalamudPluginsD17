@@ -9,3 +9,8 @@ Version 4.4.1.1:
  - Fix: Disable during cutscenes to avoid triggers on weapon unsheathe
  - Updated to API15
 """
+
+# Parsed from PR disclosures (#8219). Highest declared level "none" in #8219.
+[plugin.ai_disclosure]
+assets = false
+code = "none"
