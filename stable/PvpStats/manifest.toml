@@ -1,9 +1,10 @@
 [plugin]
 repository = "https://github.com/wrath16/PvpStats.git"
-commit = "f250b71bfda0ecfcb4d450daf76e5ce3d91643a2"
+commit = "56e06a2b449f839b19bbb10629a3111a906671b7"
 owners = ["wrath16"]
 maintainers = ["rennalol"]
 project_path = "PvpStats"
 changelog = """
-* Adds total and effective shield tracking to Crystalline Conflict matches.
+* Adds healing reduced, effective HP restored, damage mitigation and damage amplification tracking to Crystalline Conflict matches.
+* Adds new events to the Crystalline Conflict timeline: defensives, crowd control, Guard, Purify, vulnerabilities, med kits and arena events.
 """
