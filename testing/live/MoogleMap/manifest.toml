@@ -1,0 +1,5 @@
+[plugin]
+repository = "https://github.com/GitHixy/MoogleMap.git"
+commit = "d7c01c1a89cfcecfd4a815fb5672ab3c48d791bf"
+owners = ["GitHixy"]
+project_path = "."
