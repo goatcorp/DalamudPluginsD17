@@ -1,0 +1,7 @@
+[plugin]
+repository = 'https://github.com/Cytraen/SoundFilter.git'
+commit = 'ba1413b8f14f1816df6eee461354d1373e1e164d'
+owners = ['Cytraen']
+changelog = """
+- Fix muting crowds and background music
+"""
