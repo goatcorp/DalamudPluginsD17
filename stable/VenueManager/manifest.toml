@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/Jrogo7/VenueManager.git"
-commit = "ce1b50569d165d66cfbfe46ecdb0d9b18cca537a"
+commit = "7f39d0a475fe2321c73ff6edb341e5eb6480d999"
 owners = ["Jrogo7"]
 project_path = "VenueManager"
 changelog = """
