@@ -1,0 +1,12 @@
+[plugin]
+repository = "https://github.com/Talrunya/JobKeybinds.git"
+commit = "1d40e2007abfedd608bdae7df418ff452cc5a59a"
+owners = ["Talrunya"]
+maintainers = ["Talrunya"]
+project_path = "JobKeybinds"
+changelog = "Initial testing release: manual per-job hotbar keybinds, native key hints, and independent HUD-layout and command-menu selection."
+
+[plugin.ai_disclosure]
+assets = true
+code = "copilot"
+context = "I developed the concept for freely configurable key bindings across all hotbars. I defined the workflow, logic, and feature requirements, including the options to customize the color and font size of the key-hint text. I used AI assistance for the coding and technical implementation. JobKeybinds does not perform automatic rotations; it only provides freely configurable key assignments across jobs and command menus. The same key can be assigned differently depending on the selected job or command menu, helping prevent duplicate or conflicting key assignments across different command menus."
