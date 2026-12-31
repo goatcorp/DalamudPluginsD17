@@ -1,0 +1,14 @@
+[plugin]
+repository = "https://github.com/The-DLSS-Man/DlssScale.git"
+commit = "eaca023bde53d2e2ec46e4f20733508bef7a5980"
+owners = ["The-DLSS-Man"]
+project_path = ""
+changelog = "Got a new laptop and immediately found a bug where it could disable DLSS when using the quality dropdowns. Should be cleaned up now. The quality modes just set the render scale themselves now, and leave the game's own DLSS quality setting alone."
+
+[plugin.ai_disclosure]
+# true if any image or sound (including the icon) was made with generative AI, otherwise false
+assets = false
+# one of: "assist", "pair", "copilot", "auto" (see https://dalamud.dev/plugin-publishing/ai-policy)
+code = "copilot"
+# shown to users, write it in your own words between the quotes
+context = "AI (Claude Code) helped a significant amount with this plugin. However, it was still tested extensively by me personally. Frankly I'd be delighted if someone hand-crafted something even better, because the DLSS implementation in the game is unacceptable right now."
