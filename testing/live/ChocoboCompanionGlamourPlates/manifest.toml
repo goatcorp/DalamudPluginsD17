@@ -1,0 +1,10 @@
+[plugin]
+repository = "https://github.com/angelofthepast/ChocoboCompanionGlamourPlates.git"
+commit = "8e6fcbdf3c218712e57a3b328f0f1df24a39788a"
+owners = ["angelofthepast"]
+changelog = "This plugin allows you to store glamour plates for your chocobo the same(ish) way you can store them for your character. So that if you have festive glamours, or just any kind of non standard glamour it's much easier to keep track of them. It also allows you to select barding sets as your glamour as well. Once you select your glamour, it gives you a button you can press to instantly select the glamour you want from each piece's window."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "I used A.I. to write every line of code, but as for the architecture, design, UX, and logic, I was the one responsible for all of that."
