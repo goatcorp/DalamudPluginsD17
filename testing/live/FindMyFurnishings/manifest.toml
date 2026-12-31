@@ -1,0 +1,11 @@
+[plugin]
+repository = "https://github.com/SmileworksXIV/FindMyFurnishings.git"
+commit = "d96c5d146a3cf8219d161cfd903d54f949a1fb19"
+owners = ["SmileworksXIV"]
+project_path = "FindMyFurnishings"
+changelog = "First release."
+
+[plugin.ai_disclosure]
+assets = false
+code = "copilot"
+context = "An LLM was given instruction to write code based on my direction. Extensive QA and testing was conducted in-game by myself and other players. The icon was created by me, and screencaps were captured by me."
