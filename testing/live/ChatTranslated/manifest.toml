@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/kelvin124124/ChatTranslated.git"
-commit = "99b60326a4aeea2cb79a10532c514147100d4ea9"
+commit = "1445c65b50f29517cf82564baba5ef69a5dfd88d"
 owners = ["kelvin124124"]
 project_path = "ChatTranslated"
 changelog = """
