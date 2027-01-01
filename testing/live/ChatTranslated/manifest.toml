@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/kelvin124124/ChatTranslated.git"
-commit = "1445c65b50f29517cf82564baba5ef69a5dfd88d"
+commit = "f5a1bed3366768ad2344fcb28d98ea689b781ee3"
 owners = ["kelvin124124"]
 project_path = "ChatTranslated"
 changelog = """
@@ -12,14 +12,14 @@ Introduce Standard mode and Light mode
     - DeepL is no longer supported in Light mode. LLM, Google & Microsoft translate remains.
 
 Remove Inclusive mode & Exclusive mode in language detection
-  - High MixLID accuracy allows the removal both modes. Config will be migrated.
+  - High MixLID accuracy allows the removal of both modes. Config will be migrated.
 
 Remove Enable in duties switch
   - Chat in duties is now translated automatically.
 
 Add inline translation and make that default
-  - With an option to color translated text differently.
-  - Options to output to Echo, hide original text is removed.
+  - With an option to output translated text in white.
+  - Options to output to Echo and hide original text are removed.
 
 Context in deepl translation
   - DeepL will get recent chat lines with the same language as incoming language for context.
@@ -30,7 +30,7 @@ Remove IPC
 
 Update OpenAI model list
 Update default OpenRouter model to Gemini Helium
-Disable Chat2 detector by raising minimal version - waiting for upstream PR
+Disable Chat2 extra characters by raising minimal version - waiting for upstream PR
 """
 
 [plugin.ai_disclosure]
