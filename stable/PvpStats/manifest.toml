@@ -1,10 +1,11 @@
 [plugin]
 repository = "https://github.com/wrath16/PvpStats.git"
-commit = "56e06a2b449f839b19bbb10629a3111a906671b7"
+commit = "e1c731969dbe26f082da69b344412b86ffc24166"
 owners = ["wrath16"]
-maintainers = ["rennalol"]
+maintainers = ["rennalol", "originaljsx"]
 project_path = "PvpStats"
 changelog = """
-* Adds healing reduced, effective HP restored, damage mitigation and damage amplification tracking to Crystalline Conflict matches.
-* Adds new events to the Crystalline Conflict timeline: defensives, crowd control, Guard, Purify, vulnerabilities, med kits and arena events.
+* Adds Hallowed Ground to damage mitigation numbers.
+* Fixes missing target data for action status effects.
+* Fixed kill participation being NaN for teams without kills or assists. It's 0 now.
 """
