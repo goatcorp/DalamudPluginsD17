@@ -7,7 +7,7 @@ changelog = """
 Introduce Standard mode and Light mode
   - Standard mode - downloads deeplx (https://github.com/OwO-Network/DLX) and quantized MixLID (https://huggingface.co/nlpai-lab/MixLID) for better language detection & translation reliability.
     - Assets will not be downloaded until explicit consent is obtained.
-    - Takes 300 MB memory.
+    - Takes 200 MB memory.
   - Light mode - Google / Microsoft will be used for language detection. Nothing will be downloaded.
     - DeepL is no longer supported in Light mode. LLM, Google & Microsoft translate remains.
 
