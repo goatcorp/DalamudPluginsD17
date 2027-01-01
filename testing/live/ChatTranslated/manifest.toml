@@ -9,7 +9,7 @@ Introduce Standard mode and Light mode
     - Assets will not be downloaded until explicit consent is obtained.
     - Takes 200 MB memory.
   - Light mode - Google / Microsoft will be used for language detection. Nothing will be downloaded.
-    - DeepL is no longer supported in Light mode. LLM, Google & Microsoft translate remains.
+    - Keyless DeepL is no longer supported in Light mode. DeepL API, LLM, Google & Microsoft translate remains.
 
 Remove Inclusive mode & Exclusive mode in language detection
   - High MixLID accuracy allows the removal of both modes. Config will be migrated.
